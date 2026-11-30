@@ -21,7 +21,7 @@ test("JSON-RPC proxy supports the batches used by browser ethers providers", asy
   assert.equal(response.status, 200);
   const values = await response.json();
   assert.equal(values.find(x => x.id === 101).result, "0x7a69");
-  assert.ok(values.find(x => x.id === 102).result.length >= 5);
+  assert.equal(values.find(x => x.id === 102).result.length, 3);
 });
 
 test("foreign origins, non-JSON RPC bodies, oversized inputs and invalid amounts are rejected", async () => {
@@ -61,4 +61,75 @@ test("oracle refuses a contract whose immutable parameters differ from the hashe
     const registry = new Contract(config.registry, config.abi.PredictionRegistry, rpc);
     assert.equal((await registry.predictions(address)).publishedAt, 0n);
   } finally { rpc.destroy(); }
+});
+
+test("model endpoint returns hashed artifact metadata and validation-selected model", async () => {
+  const response = await fetch(base + "/api/model");
+  assert.equal(response.status, 200);
+  const model = await response.json();
+  assert.match(model.modelHash, /^0x[a-f0-9]{64}$/);
+  assert.ok(model.metrics[model.selected].test.roc_auc > 0.5);
+});
+
+test("catalog includes selectable categories and currencies", async () => {
+  const catalog = await (await fetch(base + "/api/catalog")).json();
+  assert.ok(catalog.categories.length);
+  assert.ok(catalog.currencies.includes("USD"));
+});
+
+test("listing rejects a fractional offset", async () => {
+  assert.equal((await fetch(base + "/api/campaigns?offset=0.5")).status, 400);
+});
+
+test("unregistered campaigns have no readable decision history", async () => {
+  assert.equal((await fetch(base + "/api/campaigns/0x0000000000000000000000000000000000000000/decisions")).status, 400);
+});
+
+test("unknown transaction hash reports unavailable receipt", async () => {
+  assert.equal((await fetch(base + "/api/transactions/0x" + "0".repeat(64))).status, 404);
+});
+
+test("report bodies are validated", async () => {
+  assert.equal((await post("/api/reports", { body: "too brief" })).status, 400);
+});
+
+test("two simultaneous score requests reuse one on-chain decision with a verified explanation", async () => {
+  const saved = await (await post("/api/metadata", input)).json();
+  const config = await (await fetch(base + "/api/config")).json();
+  const rpc = provider();
+  try {
+    const factory = new Contract(config.factory, config.abi.CampaignFactory, await rpc.getSigner(1));
+    const m = saved.metadata;
+    const transaction = await factory.createCampaign(saved.hash, m.goalWei, m.fundingDeadline,
+      m.votingDuration, m.submissionWindow, m.milestoneBps);
+    const receipt = await transaction.wait();
+    const address = factory.interface.parseLog(receipt.logs.find(log => log.address === config.factory)).args.campaign;
+    const route = `/api/campaigns/${address}`;
+    const replies = await Promise.all([post(route + "/score", {}), post(route + "/score", {})]);
+    assert.deepEqual(replies.map(reply => reply.status), [200, 200]);
+    const [first, second] = await Promise.all(replies.map(reply => reply.json()));
+    assert.equal(first.transactionHash, second.transactionHash);
+    assert.equal(second.reused, true);
+    const { decisions } = await (await fetch(base + route + "/decisions")).json();
+    assert.equal(decisions.length, 1);
+    assert.equal(decisions[0].inputHash, saved.hash);
+    assert.equal(decisions[0].auditHash, first.auditHash);
+    const proof = await (await fetch(base + "/api/transactions/" + first.transactionHash)).json();
+    assert.equal(proof.status, 1);
+    assert.equal(proof.from.toLowerCase(), config.oracle.toLowerCase());
+    const explanation = first.prediction.explanation;
+    assert.equal(explanation.features.length, 7);
+    const reconstructed = explanation.reference_probability
+      + explanation.features.reduce((sum, feature) => sum + feature.probability_delta, 0);
+    assert.ok(Math.abs(reconstructed - first.prediction.probability) < 1e-8);
+  } finally { rpc.destroy(); }
+});
+
+test("browser RPC excludes privileged Hardhat controls and administrative senders", async () => {
+  const config = await (await fetch(base + "/api/config")).json();
+  const reply = await (await post("/rpc", [
+    { jsonrpc: "2.0", id: 1, method: "hardhat_reset", params: [] },
+    { jsonrpc: "2.0", id: 2, method: "eth_sendTransaction", params: [{ from: config.admin, to: config.factory }] },
+  ])).json();
+  assert.deepEqual(reply.map(row => row.error.code), [-32601, -32601]);
 });

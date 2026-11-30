@@ -8,7 +8,7 @@
 <body>
   <header class="topbar"><a class="brand" href="/">StepFund<span>Fund ideas. Release by milestone.</span></a>
     <nav><a href="#campaigns">Кампанії</a><a href="#how">Як це працює</a></nav>
-    <div class="account"><span class="network" id="network">Підключення…</span><select id="account" aria-label="Навчальний акаунт"></select></div>
+    <div class="account"><span class="network" id="network">Підключення…</span><button id="connect-wallet" class="quiet" disabled type="button">Підключити гаманець</button><select id="account" aria-label="Навчальний акаунт"></select></div>
   </header>
   <main>
     <section class="hero"><div><p class="eyebrow">ІДЕЇ З ПРОЗОРИМИ ПРАВИЛАМИ</p>
@@ -22,8 +22,18 @@
       <div class="model-status" id="model-status">Завантаження моделі…</div>
     </aside></section>
     <section id="campaigns"><div class="section-title"><div><p class="eyebrow">ВІД ІДЕЇ ДО РЕЗУЛЬТАТУ</p><h2>Кампанії</h2></div><button class="quiet" id="refresh">Оновити ↻</button></div>
+      <div class="filters" id="role-view" aria-label="Робочий простір">
+        <button class="active" data-view="all">Огляд</button>
+        <button data-view="author">Кабінет автора</button>
+        <button data-view="backer">Кабінет вкладника</button>
+      </div>
+      <p id="view-context" class="hint" hidden></p>
       <div class="filters" id="filters"><button class="active" data-filter="all">Усі</button><button data-filter="1">Збір коштів</button><button data-filter="active">Виконання</button><button data-filter="5">Повернення</button><button data-filter="4">Завершені</button></div>
       <div id="campaign-list" class="grid"><p class="empty">Завантаження кампаній…</p></div>
+    </section>
+    <section id="feedback" aria-label="Активність">
+      <h2>Активність</h2><p id="transaction" role="status">Транзакцій у цій вкладці ще немає.</p>
+      <ul id="notifications" aria-live="polite"></ul>
     </section>
     <section id="how" class="explanation"><h2>Рішення залишається за вкладниками.</h2><p>Оцінка моделі описує шанси зібрати цільову суму. Вона не підтверджує виконання обіцянок автора. Кожен етап має окремий звіт і голосування; невиплачені кошти можна повернути після відхилення етапу або пропуску строку звіту.</p></section>
     <footer><span>StepFund · Бєлік Єгор та Глоба Максим · ПЗПІ-23-6</span><span>Навчальна локальна мережа · тестовий ETH</span></footer>
@@ -42,7 +52,8 @@
       <button class="primary" type="submit">Зберегти та створити в блокчейні ↗</button>
     </form>
   </dialog>
-  <dialog id="detail-dialog"><div class="dialog-head"><span class="eyebrow">КАМПАНІЯ ТА ЇЇ ЕТАПИ</span><button class="close" data-close="detail-dialog" aria-label="Закрити">×</button></div><div id="detail"></div></dialog>
+  <dialog id="detail-dialog"><div class="dialog-head"><span class="eyebrow">КАМПАНІЯ ТА ЇЇ ЕТАПИ</span><button class="close" data-close="detail-dialog" aria-label="Закрити">×</button></div><p class="transaction-detail" id="detail-transaction" role="status" hidden></p><div id="detail"></div></dialog>
+  <dialog id="audit-dialog"><div class="dialog-head"><h2 id="audit-title">Аудит прогнозів</h2><button class="close" data-close="audit-dialog" aria-label="Закрити аудит">×</button></div><div id="audit-content"></div></dialog>
   <div id="toast" role="status" aria-live="polite" hidden></div>
   <script type="module" src="/app.js"></script>
 </body>

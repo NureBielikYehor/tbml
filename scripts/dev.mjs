@@ -1,7 +1,10 @@
 import { spawn } from "node:child_process";
 import { once } from "node:events";
 import net from "node:net";
+import { Wallet } from "ethers";
 import { provider, deployContracts } from "../server/chain.mjs";
+
+process.env.ORACLE_PRIVATE_KEY ||= Wallet.createRandom().privateKey;
 
 const children = [];
 function start(command, args, options = {}) {

@@ -1,5 +1,5 @@
 import fs from "node:fs";
-import { Contract, ContractFactory, JsonRpcProvider } from "ethers";
+import { Contract, ContractFactory, JsonRpcProvider, Wallet, parseEther, toQuantity } from "ethers";
 
 export function artifact(name) { return JSON.parse(fs.readFileSync(`artifacts/${name}.json`, "utf8")); }
 export function provider() {
@@ -10,14 +10,15 @@ export function provider() {
 export async function requireLocalChain(rpc) {
   if ((await rpc.getNetwork()).chainId !== 31337n) throw new Error("This development workflow requires local chain 31337");
 }
+const deploymentFile = process.env.DEPLOYMENT_FILE || "data/local/deployment.json";
 export function deployment() {
-  if (!fs.existsSync("data/local/deployment.json")) throw new Error("Deploy contracts first: npm run deploy");
-  return JSON.parse(fs.readFileSync("data/local/deployment.json", "utf8"));
+  if (!fs.existsSync(deploymentFile)) throw new Error("Deploy contracts first: npm run deploy");
+  return JSON.parse(fs.readFileSync(deploymentFile, "utf8"));
 }
 export async function deployContracts(rpc) {
   await requireLocalChain(rpc);
   const admin = await rpc.getSigner(0);
-  const oracle = await rpc.getSigner(4);
+  const oracleAddress = process.env.ORACLE_PRIVATE_KEY ? new Wallet(process.env.ORACLE_PRIVATE_KEY).address : await (await rpc.getSigner(4)).getAddress();
   const r = artifact("PredictionRegistry");
   const registry = await new ContractFactory(r.abi, r.bytecode, admin).deploy(await admin.getAddress());
   await registry.waitForDeployment();
@@ -25,11 +26,13 @@ export async function deployContracts(rpc) {
   const factory = await new ContractFactory(f.abi, f.bytecode, admin).deploy(registry.target);
   await factory.waitForDeployment();
   await (await registry.setFactory(factory.target)).wait();
-  await (await registry.setOracle(await oracle.getAddress(), true)).wait();
+  await (await registry.setOracle(oracleAddress, true)).wait();
+  if (process.env.ORACLE_PRIVATE_KEY) await rpc.send("hardhat_setBalance", [oracleAddress, toQuantity(parseEther("10"))]);
   const result = { chainId: 31337, registry: registry.target, factory: factory.target,
-    admin: await admin.getAddress(), oracle: await oracle.getAddress(), deployedAt: new Date().toISOString() };
+    registryBlock: (await registry.deploymentTransaction().wait()).blockNumber,
+    admin: await admin.getAddress(), oracle: oracleAddress, deployedAt: new Date().toISOString() };
   fs.mkdirSync("data/local", { recursive: true });
-  fs.writeFileSync("data/local/deployment.json", JSON.stringify(result, null, 2));
+  fs.writeFileSync(deploymentFile, JSON.stringify(result, null, 2));
   return result;
 }
 export function contract(name, address, runner) { return new Contract(address, artifact(name).abi, runner); }

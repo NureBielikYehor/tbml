@@ -6,6 +6,7 @@ import sys
 from pathlib import Path
 import joblib
 from ml.features import inference_features
+from ml.explain import explain
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -30,7 +31,9 @@ def main():
             frame = inference_features(request["features"])
             scores = {name: float(model.predict_proba(frame)[0, 1]) for name, model in bundle["models"].items()}
             print(json.dumps({"id": request["id"], "result": {"scores": scores,
-                  "probability": scores[bundle["selected"]], **metadata}}), flush=True)
+                  "probability": scores[bundle["selected"]],
+                  "explanation": explain(bundle["models"][bundle["selected"]], frame, bundle["reference"])
+                  if "reference" in bundle else None, **metadata}}), flush=True)
         except Exception as error:
             print(json.dumps({"id": request.get("id"), "error": str(error)}), flush=True)
 
