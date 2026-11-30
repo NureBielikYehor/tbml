@@ -242,4 +242,4 @@ cp benchmarks/lab4/*.json reports/lab4/
 npm run lab4:charts
 ```
 
-Вимірювання Sepolia спираються на наявне розгортання ЛР 2. `npm run lab4:sepolia:history` читає історичні квитанції через Etherscan. `node --env-file=.env.sepolia scripts/lab4/sepolia-latency.mjs` створює п’ять порожніх чернеток і потребує навчального гаманця з тестовим ETH для газу. Нові вихідні файли зберігаються в `reports/lab4/`.
+Вимірювання Sepolia спираються на наявне розгортання ЛР 2. `npm run lab4:sepolia:history` читає історичні квитанції через Etherscan. Якщо локального звіту ЛР 2 немає, команда бере збережені хеші транзакцій із `benchmarks/lab4/sepolia.json`. `node --env-file=.env.sepolia scripts/lab4/sepolia-latency.mjs` створює п’ять порожніх чернеток і потребує навчального гаманця з тестовим ETH для газу. Нові вихідні файли зберігаються в `reports/lab4/`.

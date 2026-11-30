@@ -24,6 +24,11 @@ assert.equal(endpoint.protocol, "http:");
 assert.ok(["127.0.0.1", "[::1]", "localhost"].includes(endpoint.hostname), "Use a loopback API for the benchmark");
 const base = endpoint.origin;
 const config = await fetch(base + "/api/config", { signal: AbortSignal.timeout(5000) }).then(response => response.json()).catch(() => null);
+assert.equal(config?.chainId, 31337, "Start StepFund on local Hardhat before measuring.");
+const listing = await fetch(base + "/api/campaigns", { signal: AbortSignal.timeout(5000) });
+assert.ok(listing.ok, "The campaign list must be reachable before measuring.");
+const initial = await listing.json();
+assert.ok(initial.count > 0, "Run npm run demo to seed a campaign before measuring.");
 const worker = new PythonWorker();
 let chain, central;
 try {
@@ -46,30 +51,25 @@ try {
     scope: "Same inference reused per pair. EVM uses embedded Hardhat, SQLite uses loopback HTTP and durable commits. No interactive signing or real deadline waiting. SQLite reference implements a fixed scripted flow.",
     pairs, versions: chain.versions, localRegistry: chain.registry });
   save("gas", { at: new Date().toISOString(), rows: await chain.gas() });
-  if (config?.chainId === 31337) {
-    const initial = await (await fetch(base + "/api/campaigns")).json();
-    const load = [];
-    for (const users of [10, 50, 100, 150]) {
-      for (let repeat = 1; repeat <= 5; repeat++) {
-        const start = performance.now();
-        const requests = await Promise.all(Array.from({ length: users }, async (_, index) => {
-          const begin = performance.now();
-          const route = index % 2 === 0 ? "/api/config" : "/api/campaigns";
-          try {
-            const response = await fetch(base + route, { signal: AbortSignal.timeout(20000) });
-            await response.arrayBuffer();
-            return { route, status: response.status, ms: performance.now() - begin };
-          } catch {
-            return { route, status: 0, ms: performance.now() - begin };
-          }
-        }));
-        load.push({ users, repeat, wallMs: performance.now() - start, requests });
-      }
+  const load = [];
+  for (const users of [10, 50, 100, 150]) {
+    for (let repeat = 1; repeat <= 5; repeat++) {
+      const start = performance.now();
+      const requests = await Promise.all(Array.from({ length: users }, async (_, index) => {
+        const begin = performance.now();
+        const route = index % 2 === 0 ? "/api/config" : "/api/campaigns";
+        try {
+          const response = await fetch(base + route, { signal: AbortSignal.timeout(20000) });
+          await response.arrayBuffer();
+          return { route, status: response.status, ms: performance.now() - begin };
+        } catch {
+          return { route, status: 0, ms: performance.now() - begin };
+        }
+      }));
+      load.push({ users, repeat, wallMs: performance.now() - start, requests });
     }
-    save("load", { at: new Date().toISOString(), scope: "Concurrent local read requests, one request per simulated user per burst", campaignCount: initial.count, load });
-  } else {
-    console.warn("Skipped HTTP load: run the local StepFund server first");
   }
+  save("load", { at: new Date().toISOString(), scope: "Concurrent local read requests, one request per simulated user per burst", campaignCount: initial.count, load });
 } finally {
   await central?.close();
   await chain?.close();
