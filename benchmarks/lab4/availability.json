@@ -1,0 +1,66 @@
+{
+  "at": "2026-11-30T11:57:04.024Z",
+  "scope": "Disabled signing, missing Python and isolated SQLite outage. Verified chain state and healthy data.",
+  "rows": [
+    {
+      "repeat": 1,
+      "unavailableModelStatus": 503,
+      "unavailableOracleStatus": 503,
+      "draftUnchanged": true,
+      "healthyModelStatus": 200,
+      "chainListingStatus": 200,
+      "unavailableContentStatus": 400,
+      "healthyContentStatus": 200,
+      "unchangedCampaignCount": 4,
+      "unchangedFundsAndState": true
+    },
+    {
+      "repeat": 2,
+      "unavailableModelStatus": 503,
+      "unavailableOracleStatus": 503,
+      "draftUnchanged": true,
+      "healthyModelStatus": 200,
+      "chainListingStatus": 200,
+      "unavailableContentStatus": 400,
+      "healthyContentStatus": 200,
+      "unchangedCampaignCount": 4,
+      "unchangedFundsAndState": true
+    },
+    {
+      "repeat": 3,
+      "unavailableModelStatus": 503,
+      "unavailableOracleStatus": 503,
+      "draftUnchanged": true,
+      "healthyModelStatus": 200,
+      "chainListingStatus": 200,
+      "unavailableContentStatus": 400,
+      "healthyContentStatus": 200,
+      "unchangedCampaignCount": 4,
+      "unchangedFundsAndState": true
+    },
+    {
+      "repeat": 4,
+      "unavailableModelStatus": 503,
+      "unavailableOracleStatus": 503,
+      "draftUnchanged": true,
+      "healthyModelStatus": 200,
+      "chainListingStatus": 200,
+      "unavailableContentStatus": 400,
+      "healthyContentStatus": 200,
+      "unchangedCampaignCount": 4,
+      "unchangedFundsAndState": true
+    },
+    {
+      "repeat": 5,
+      "unavailableModelStatus": 503,
+      "unavailableOracleStatus": 503,
+      "draftUnchanged": true,
+      "healthyModelStatus": 200,
+      "chainListingStatus": 200,
+      "unavailableContentStatus": 400,
+      "healthyContentStatus": 200,
+      "unchangedCampaignCount": 4,
+      "unchangedFundsAndState": true
+    }
+  ]
+}

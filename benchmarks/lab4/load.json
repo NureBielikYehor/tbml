@@ -1,0 +1,7897 @@
+{
+  "at": "2026-11-30T11:39:52.883Z",
+  "scope": "Concurrent local read requests, one request per simulated user per burst",
+  "campaignCount": 1,
+  "load": [
+    {
+      "users": 10,
+      "repeat": 1,
+      "wallMs": 293.32342900000003,
+      "requests": [
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 45.275701999999
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 289.78812500000095
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 46.08130700000038
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 289.70941499999935
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 46.13578199999938
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 289.2712389999997
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 46.12279200000012
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 289.0702390000006
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 47.274664000000485
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 289.1471329999986
+        }
+      ]
+    },
+    {
+      "users": 10,
+      "repeat": 2,
+      "wallMs": 348.23943099999997,
+      "requests": [
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 80.64377200000126
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 339.5612430000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 82.99654499999997
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 340.04949599999964
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 84.40054000000055
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 340.4019779999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 88.5442210000001
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 345.37075099999856
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 89.32859499999904
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 346.0072029999992
+        }
+      ]
+    },
+    {
+      "users": 10,
+      "repeat": 3,
+      "wallMs": 306.6401700000006,
+      "requests": [
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 57.38199999999961
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 295.65705100000014
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 61.80609000000004
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 296.79516499999954
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 63.99899799999912
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 297.19597599999906
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 67.38847600000008
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 304.3304189999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 68.97803600000043
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 304.61823000000004
+        }
+      ]
+    },
+    {
+      "users": 10,
+      "repeat": 4,
+      "wallMs": 384.0384269999995,
+      "requests": [
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 53.77755400000024
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 381.7410380000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 56.93921399999999
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 382.11998999999923
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 65.04652899999928
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 382.15721499999927
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 66.97858499999893
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 382.1334000000006
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 68.71264300000075
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 382.2950089999995
+        }
+      ]
+    },
+    {
+      "users": 10,
+      "repeat": 5,
+      "wallMs": 359.2394660000009,
+      "requests": [
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 59.458010000000286
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 357.28834300000017
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 61.7259269999995
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 355.18846099999973
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 63.292858999999225
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 355.2163270000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 66.56919700000071
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 355.3128460000007
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 68.37379599999986
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 355.2991579999998
+        }
+      ]
+    },
+    {
+      "users": 50,
+      "repeat": 1,
+      "wallMs": 1074.0843210000003,
+      "requests": [
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 189.70600399999967
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1034.8426319999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 192.5070109999997
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1034.9643639999995
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 227.55081099999916
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1034.588065
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 229.72158000000127
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1034.5944909999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 231.3262969999996
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1034.4572549999993
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 232.48640999999952
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1034.6267580000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 234.32020100000045
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1034.5423200000005
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 236.02038800000082
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1034.6067839999996
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 237.4352089999993
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1036.9205860000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 235.49686699999984
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1032.9759489999997
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 236.13723000000027
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1032.7469419999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 240.7088930000009
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1031.5068629999987
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 241.39947199999915
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1031.2548799999986
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 242.76896599999964
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1030.4147030000004
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 245.7165669999995
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1030.2992569999988
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 267.7698330000003
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1049.536435
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 269.1817899999987
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1049.555291999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 270.41167399999904
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1050.323113999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 271.90059400000064
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1053.8486430000012
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 273.2540260000005
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1050.5033729999996
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 270.4449170000007
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1051.8892099999994
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 272.78295400000025
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1052.057804
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 274.14183199999934
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1051.964148000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 276.2793579999998
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1051.8487730000015
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 278.2536680000012
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1051.8010720000002
+        }
+      ]
+    },
+    {
+      "users": 50,
+      "repeat": 2,
+      "wallMs": 1068.4745359999997,
+      "requests": [
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 122.07749899999908
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1053.4260860000013
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 136.27138300000115
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1053.562763
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 137.86841699999968
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1053.6717139999982
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 139.77679800000078
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1053.740366
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 141.25105299999996
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1056.1240100000014
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 144.7571650000009
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1056.406513
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 146.70926599999984
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1055.8700719999997
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 147.4395139999997
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1055.9298549999985
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 150.2718100000002
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1055.9957840000006
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 151.76303600000028
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1056.0490709999995
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 156.7182610000018
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1056.1119280000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 159.67619999999988
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1055.2554789999995
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 175.29852299999948
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1054.3468589999993
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 179.6304940000009
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1054.3776589999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 182.94594400000096
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1056.3109029999996
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 184.50470499999938
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1056.5711980000015
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 195.9455620000008
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1056.6332160000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 197.8115510000007
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1056.6986560000005
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 198.81815599999936
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1056.8323299999993
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 202.53665199999887
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1056.9194200000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 203.83672600000136
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1057.091088000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 206.55993099999978
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1057.4256220000007
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 207.87082999999984
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1057.6303930000013
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 209.51835800000117
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1058.1691389999996
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 233.9674930000001
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1058.0802329999988
+        }
+      ]
+    },
+    {
+      "users": 50,
+      "repeat": 3,
+      "wallMs": 1038.8643930000017,
+      "requests": [
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 68.93785600000047
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 934.5983770000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 75.29393600000003
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 934.8000059999995
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 77.26740699999937
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 934.6090629999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 78.6667239999988
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 934.6687760000004
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 80.25838099999964
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 934.7046740000005
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 81.48218900000029
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 935.1506730000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 82.70990800000072
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 935.4118060000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 84.18067100000007
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 935.5438729999987
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 126.76931699999841
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 999.2072779999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 128.28254299999935
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 999.4137959999989
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 129.59442000000126
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 999.8011289999995
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 130.77094600000055
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 998.5297599999994
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 130.23569100000168
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1019.8056489999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 348.2365979999995
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1019.8871529999997
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 348.35853999999927
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1019.9298249999993
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 350.09965399999965
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1020.0901080000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 352.23194200000034
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1020.1828559999994
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 357.3514329999998
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1020.5099179999997
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 358.1623469999995
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1020.3795960000007
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 358.60939300000064
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1020.5002109999987
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 366.8487120000009
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1020.5979169999991
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 368.8001839999997
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1023.1854249999997
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 371.7180349999999
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1023.3364890000012
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 373.57054400000015
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1023.3802090000008
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 375.6026810000003
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1026.921523000001
+        }
+      ]
+    },
+    {
+      "users": 50,
+      "repeat": 4,
+      "wallMs": 954.347017,
+      "requests": [
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 99.97433900000033
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 935.7937709999987
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 103.61573400000088
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 935.8983220000009
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 105.42180000000008
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 936.0351390000014
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 106.62444800000048
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 936.0076910000007
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 106.81985999999961
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 936.0778809999993
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 107.57559899999978
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 936.4766689999997
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 107.0124790000009
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 935.5225129999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 108.26785500000005
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 936.8091780000013
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 109.50514300000032
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 937.5942510000004
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 110.78733800000009
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 941.1019029999989
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 112.07072100000005
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 941.0038480000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 113.92986500000006
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 941.0231230000009
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 115.31291000000056
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 941.0921950000011
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 116.29996000000028
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 940.1642300000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 116.85665599999993
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 940.222267000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 118.25268999999935
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 940.2104640000016
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 119.46944500000063
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 940.3049580000006
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 120.54323699999986
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 940.166604
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 121.97300399999949
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 939.9457009999987
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 122.93917300000066
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 939.9408119999989
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 124.30049700000018
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 939.896322999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 125.67977000000064
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 939.9651849999991
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 126.95267600000079
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 940.284146
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 128.5492919999997
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 944.1015390000011
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 133.95016899999973
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 944.3298460000005
+        }
+      ]
+    },
+    {
+      "users": 50,
+      "repeat": 5,
+      "wallMs": 1068.6447049999988,
+      "requests": [
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 126.63025200000084
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1057.8113780000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 130.60031600000002
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1057.9557370000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 130.81682
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1058.017686000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 137.6619929999997
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1058.0775390000017
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 138.54107099999965
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1058.5063580000005
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 138.5853500000012
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1058.5335959999993
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 138.84571400000095
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1058.954173
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 138.9848349999993
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1059.0265980000004
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 139.0947639999995
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1059.7240909999982
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 139.2176130000007
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1059.9047679999985
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 140.18420100000003
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1059.9792869999983
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 140.7800069999994
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1060.0783199999987
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 140.99972400000115
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1060.1682749999982
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 141.00258799999938
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1060.1154750000005
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 140.65017400000033
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1056.7753010000015
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 137.54557000000023
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1056.634363000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 137.64285700000073
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1056.8739850000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 137.77597199999946
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1056.9129560000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 140.32325200000014
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1057.0643000000018
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 140.58801700000004
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1052.0822519999983
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 137.4053299999996
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1051.8824400000012
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 139.3734259999983
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1052.218789999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 141.79673899999943
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1052.092659
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 141.54266100000132
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1051.5773089999984
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 143.4769550000001
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1051.6067109999985
+        }
+      ]
+    },
+    {
+      "users": 100,
+      "repeat": 1,
+      "wallMs": 1587.2296010000027,
+      "requests": [
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 159.32798099999854
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1354.4713590000028
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 167.74595500000214
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1355.1602620000012
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 169.01467199999752
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1355.8213690000011
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 170.28757899999982
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1356.246836000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 171.7699369999973
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1356.6128690000005
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 173.0494080000026
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1357.2679690000004
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 174.24318700000003
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1357.4637320000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 175.26019900000028
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1357.8019679999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 176.3923079999986
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1358.2843549999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 177.52616300000227
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1358.667289000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 178.838878999999
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1460.964602
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 243.87948999999935
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1461.1140599999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 245.3365649999978
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1461.2105090000005
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 246.47831299999962
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1461.4337889999988
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 247.50496300000304
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1459.586376000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 246.648164000002
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1458.895797000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 247.09514099999797
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1458.8265859999992
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 242.72622000000047
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1453.3465770000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 249.32807100000355
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1453.3960239999979
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 250.8392730000014
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1453.3490219999985
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 252.478701
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1453.390786
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 254.6601589999991
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1453.5630820000006
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 255.9666580000012
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1507.0850480000008
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 257.0018999999993
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1453.1645740000022
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 409.389742000003
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1507.0523629999989
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 419.1226000000024
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1507.551652000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 423.9813810000014
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1507.3713239999997
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 426.99289000000135
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1507.5186869999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 434.39162000000215
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1507.6726850000014
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 437.07669499999975
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1507.8016800000005
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 438.8820639999976
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1507.9783760000028
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 439.9096920000011
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1508.1854530000019
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 446.9973539999992
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1508.4306610000021
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 448.2937980000024
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1508.636899000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 449.9439820000007
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1508.8056340000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 451.28009400000155
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1508.995669
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 452.3155450000013
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1509.531133999997
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 453.28094500000225
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1509.7476380000007
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 454.2804290000022
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1509.9273380000013
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 454.9208629999994
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1509.8350090000022
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 455.9490500000029
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1509.5900110000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 456.4131390000002
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1510.1192589999991
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 457.63995200000136
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1510.3544120000006
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 458.76144600000043
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1510.5226570000013
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 459.9117130000013
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1510.8451090000017
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 461.10584000000017
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1511.107079999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 481.4767549999997
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1541.087173
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 741.5546819999981
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1556.7100059999975
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 1258.1552530000008
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1557.4014239999997
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 1260.5142450000021
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1557.7729039999977
+        }
+      ]
+    },
+    {
+      "users": 100,
+      "repeat": 2,
+      "wallMs": 1769.2190859999973,
+      "requests": [
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 95.89701700000296
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1624.7497120000007
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 97.18654700000116
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1625.201229000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 97.76384600000165
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1625.598689999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 102.11028099999749
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1691.8950019999975
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 193.35510400000203
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1692.3587399999997
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 194.88530199999877
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1696.1688039999972
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 195.10362299999906
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1696.656497
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 195.3100000000013
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1696.9698009999993
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 196.39978699999847
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1699.2468020000015
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 200.20167799999763
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1699.5893680000008
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 200.44318500000008
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1699.8368819999996
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 207.7634160000016
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1700.121898999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 208.0506680000035
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1700.403914999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 208.1522159999986
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1700.686837000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 207.7645330000014
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1700.015255000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 207.52700600000026
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1700.8589939999983
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 207.89848599999823
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1700.8136680000025
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 207.87634699999762
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1700.811224000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 207.97873299999992
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1700.6806219999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 208.06470600000102
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1700.7215490000017
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 208.52774599999975
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1700.9308599999968
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 209.54154700000072
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1703.100795000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 210.55569699999978
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1703.328265
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 211.43400699999984
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1743.9152759999997
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 378.3704480000015
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1744.0525830000006
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 379.1293319999968
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1744.1053809999976
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 385.7356570000011
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1744.3386480000008
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 387.1476849999999
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1744.4141450000025
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 389.7495820000004
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1744.4362849999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 390.54541099999915
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1744.5740799999985
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 390.9662680000001
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1744.6119330000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 391.24227699999756
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1753.457477
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 391.47917400000006
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1753.697658000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 391.6971459999986
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1753.7376069999991
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 392.6848960000025
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1753.7778350000008
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 394.678484
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1753.8174340000005
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 395.0408849999985
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1753.8603860000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 395.6634410000006
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1754.111671999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 396.0282159999988
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1754.1565789999986
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 396.357721999997
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1754.202394
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 404.17689099999916
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1754.127805
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 404.6814860000013
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1754.168103
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 404.83750900000086
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1752.3166390000006
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 402.74928700000237
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1752.0316220000022
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 402.84343100000115
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1752.0541799999992
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 402.9544080000014
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1752.576305999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 403.110012000001
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1752.6184190000022
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 403.4117210000004
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1752.6546669999989
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 408.6532279999992
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1752.5663890000033
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 409.1912080000002
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1751.4477589999988
+        }
+      ]
+    },
+    {
+      "users": 100,
+      "repeat": 3,
+      "wallMs": 1706.9743310000013,
+      "requests": [
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 208.03183200000058
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1638.111990999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 209.34091700000135
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1638.3913519999987
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 211.34051199999885
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1638.672389000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 212.7914430000019
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1638.885961
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 214.2652820000003
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1639.1588969999975
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 215.3557669999973
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1639.2662409999975
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 216.24860499999704
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1639.3264439999984
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 217.9260269999977
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1639.7158029999991
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 220.52331600000252
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1640.0853270000007
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 229.58229100000244
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1638.0939739999994
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 228.43425800000114
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1638.3129929999996
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 229.95712400000048
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1638.6097440000012
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 231.13365299999714
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1638.939250000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 232.22783999999956
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1639.427504000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 233.32160699999804
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1639.9306319999996
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 234.45343800000046
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1640.2201199999981
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 235.4775750000008
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1640.5033219999968
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 236.88995400000204
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1637.6713010000021
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 234.83986299999742
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1637.678355
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 235.91645100000096
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1638.019315999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 237.07537899999807
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1681.3535110000012
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 428.5770760000014
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1680.027105000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 431.21543100000054
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1680.123553999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 432.332105999998
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1680.1787980000008
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 433.4877529999976
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1680.247381000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 434.64926600000035
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1680.3253929999992
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 435.7620999999999
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1680.4629080000013
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 436.8444829999971
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1680.5401520000014
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 438.31874099999914
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1680.5945569999967
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 439.57642399999895
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1680.6566449999991
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 441.0778500000015
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1680.7111910000021
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 442.6910889999999
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1680.8532459999988
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 444.41027499999836
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1680.8957780000019
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 441.8814310000016
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1678.1671910000005
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 444.80522199999905
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1678.4632440000023
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 446.84336899999835
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1678.7625090000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 448.24988200000007
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1678.9481440000018
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 449.3595740000019
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1679.0334889999976
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 450.51689599999736
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1679.1149930000029
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 451.65438300000096
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1679.179455999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 452.7644240000009
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1679.8877059999977
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 453.8642680000012
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1679.9805930000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 455.3524940000025
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1680.0502940000006
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 456.5290219999988
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1680.195212999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 457.8700940000017
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1676.283460999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 455.4370000000017
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1676.2729150000014
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 456.20719800000006
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1675.9411050000017
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 457.9308549999987
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1675.9242730000005
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 253.08639199999743
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1664.1174310000024
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 254.2861069999999
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1664.1473229999974
+        }
+      ]
+    },
+    {
+      "users": 100,
+      "repeat": 4,
+      "wallMs": 1679.9611380000024,
+      "requests": [
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 185.5519779999995
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1651.0021479999996
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 192.17709399999876
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1651.4264280000025
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 194.77221700000155
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1651.7654330000005
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 196.50767799999812
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1652.1075810000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 198.01944000000003
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1652.431429999997
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 199.37510800000018
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1652.7408219999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 200.8684319999993
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1653.0571990000026
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 202.16990500000247
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1653.3733649999995
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 203.72783199999685
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1653.6767529999997
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 206.12419099999897
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1653.977973000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 207.27920799999993
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1654.2941399999982
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 208.38903899999787
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1654.6437609999994
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 209.5382610000015
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1654.9437249999974
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 211.0265560000007
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1655.2555619999985
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 212.13778499999898
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1655.2336319999995
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 210.3796259999981
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1651.5606640000005
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 210.0784050000002
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1652.0536670000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 211.24774100000286
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1652.3331670000007
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 212.4244080000026
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1652.6712650000009
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 213.84090900000228
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1652.9399400000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 214.97574199999872
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1653.2829950000014
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 216.019016000002
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1653.6125719999982
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 217.38718599999993
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1653.9501799999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 218.53228700000182
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1654.552343000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 219.83033799999976
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1654.967195000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 223.6209170000002
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1655.262200000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 225.1094919999996
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1655.5747349999983
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 226.31423699999868
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1655.8810539999977
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 227.41799100000208
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1656.1868849999992
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 228.549543000001
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1656.4914590000008
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 229.72725899999932
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1656.7972889999983
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 230.33801200000016
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1656.0563540000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 233.25125800000023
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1656.6821930000006
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 235.91831699999966
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1656.7419770000015
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 237.38140099999873
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1657.5468159999982
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 270.2682649999988
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1657.8782079999983
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 271.57916699999987
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1658.199682999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 273.0935830000017
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1659.404567999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 274.3805289999982
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1659.478737999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 275.70972900000197
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1659.5370540000004
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 277.1781200000005
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1659.6757570000009
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 278.3359329999985
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1659.735052
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 279.4040700000005
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1661.4397830000016
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 281.151332999998
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1661.5102530000004
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 282.49338400000124
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1661.595387999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 283.8195799999994
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1661.6453939999992
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 285.3097620000008
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1661.8371739999966
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 286.7991059999986
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1661.9031039999973
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 288.25366900000154
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1661.9605130000018
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 289.91831099999763
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1663.696393000002
+        }
+      ]
+    },
+    {
+      "users": 100,
+      "repeat": 5,
+      "wallMs": 1703.2253060000003,
+      "requests": [
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 188.01671999999962
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1642.5583880000013
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 196.19634299999962
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1642.734594999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 197.9758729999994
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1643.010463999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 198.6535339999973
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1643.098742000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 199.3030469999976
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1643.1907920000012
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 200.09363999999914
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1643.359596000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 203.0544489999993
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1643.4852390000015
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 203.7036139999982
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1643.5934909999996
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 209.1105779999998
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1643.6828170000008
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 209.49581699999908
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1644.582709000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 209.92247099999804
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1644.334777
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 210.5139479999998
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1644.3752840000016
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 222.19969199999832
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1644.4662160000007
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 224.36069000000134
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1644.7047200000015
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 317.27618900000016
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1684.1119020000006
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 317.43270100000154
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1684.3490789999996
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 317.5300590000006
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1684.472976000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 317.6269969999994
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1684.5774579999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 317.72903399999996
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1684.7033099999971
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 317.9131329999982
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1684.9014469999966
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 318.0438740000027
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1685.002924999997
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 319.38906700000007
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1685.0806580000026
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 319.43732699999964
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1685.0216419999997
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 320.5345869999983
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1685.0291159999979
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 324.432374
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1685.2978619999994
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 327.9379360000021
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1685.4100249999974
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 328.3205909999997
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1685.6274379999995
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 328.67181800000253
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1685.728916
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 328.88196700000117
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1685.7826929999974
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 343.5215360000002
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1685.8885699999992
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 344.0097889999997
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1687.8071539999983
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 350.74637200000143
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1688.0258939999985
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 351.07224700000006
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1688.1104010000017
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 351.31927200000064
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1688.219631
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 351.6019159999996
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1688.3292800000017
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 351.7758880000001
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1688.4276150000005
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 351.99379000000044
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1688.5211320000017
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 353.9213810000001
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1690.2560350000022
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 356.2571190000017
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1690.4016520000005
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 357.34460200000103
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1690.637781999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 357.5774500000007
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1690.7358370000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 357.71782800000074
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1691.113953
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 357.9226699999999
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1691.2034889999995
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 358.1024389999984
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1691.4390600000006
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 363.8364650000003
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1691.5532490000005
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 469.20804599999974
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1692.6423380000015
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 472.4507999999987
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1692.7562490000018
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 473.8935610000008
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1692.8545829999966
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 475.0632460000015
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1692.9394399999983
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 476.2366320000001
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 1693.0600540000014
+        }
+      ]
+    },
+    {
+      "users": 150,
+      "repeat": 1,
+      "wallMs": 2881.4718729999986,
+      "requests": [
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 203.7018829999979
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2727.6877239999994
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 208.35722800000076
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2728.372929000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 210.66237700000056
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2729.4088699999993
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 213.35241499999756
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2729.752345000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 218.80750199999966
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2741.8401000000013
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 223.8520669999998
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2742.3597819999995
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 224.39905599999838
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2742.6353020000024
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 224.83625700000266
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2743.0130690000005
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 225.80696700000044
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2744.056553000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 226.2227270000003
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2746.1627279999993
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 226.74548100000175
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2748.361721000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 236.41675600000235
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2748.788864000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 237.7049610000031
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2749.128708
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 238.26123899999948
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2749.420430000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 238.71750599999723
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2749.4933439999986
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 239.8550639999994
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2749.875441
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 300.4006699999991
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2750.0111400000023
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 306.45659199999864
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2750.216121999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 308.5488689999984
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2750.533685999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 311.3205510000007
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2750.4037839999983
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 312.8448150000004
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2750.7178559999993
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 314.16423799999757
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2751.017609999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 315.2215499999984
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2751.3502599999993
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 316.58755700000256
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2751.5994500000015
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 316.7156439999999
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2753.586407999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 319.32808999999907
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2753.663931000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 320.53730500000165
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2753.8042410000016
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 321.93585800000074
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2753.8502660000013
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 323.0275309999997
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2753.908302
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 324.25818699999945
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2753.978632000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 325.62572999999975
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2754.045887999997
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 327.9551139999967
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2754.1042049999996
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 329.163700000001
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2754.153162999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 330.26710699999967
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2754.2202799999977
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 331.53882899999735
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2754.289002999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 332.97586299999966
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2754.3532559999985
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 335.2736789999981
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2754.4217690000005
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 337.3776179999986
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2754.493495999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 338.99539899999945
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2754.5745099999986
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 340.3102820000022
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2756.7691029999987
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 341.67873300000065
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2756.8719789999996
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 342.99578199999814
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2756.858917999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 344.35138200000074
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2764.095634000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 345.99744799999826
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2815.9659070000016
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 346.87052199999744
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2815.9501949999976
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 382.3787279999997
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2815.8318850000032
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 347.5212240000001
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2815.7901200000015
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 384.1596550000031
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2816.158736999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 348.0930060000028
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2815.0741879999987
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 348.01736900000105
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2814.8872260000026
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 384.53979600000093
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2815.3437019999983
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 385.5523409999987
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2815.206954999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 386.7523379999984
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2815.088785
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 387.9042130000016
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2814.9639800000004
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 389.47359399999914
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2814.8391759999977
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 390.85524499999883
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2814.792802
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 392.2035819999983
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2814.8403639999997
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 393.529430999999
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2814.761445
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 395.02289499999824
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2814.2093569999997
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 396.51321800000005
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2811.622123000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 395.30882199999905
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2811.405060000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 396.45518000000084
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2823.8105890000006
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 397.79807000000073
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2830.9949229999984
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 399.4240920000011
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2835.2169109999995
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 401.86473099999785
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2838.400303999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 403.33263499999885
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2838.476010999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 405.0736829999987
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2838.264185
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 407.30382400000235
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2838.1490189999968
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 411.28094899999996
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2837.7704840000006
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 412.6800599999988
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2837.647286000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 415.0443640000012
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2843.7194139999992
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 419.07498699999996
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2845.2274770000004
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 423.0495289999999
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2846.352326
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 423.8672899999983
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2848.329784999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 426.8062400000017
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2851.3639980000007
+        }
+      ]
+    },
+    {
+      "users": 150,
+      "repeat": 2,
+      "wallMs": 2929.6778220000015,
+      "requests": [
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 434.45904599999994
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2826.290605000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 435.8858139999975
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2826.8075629999985
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 437.3991849999984
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2827.1577430000034
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 439.20497700000124
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2827.4336120000007
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 440.01114400000006
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2827.4036510000005
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 440.53836899999806
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2826.804143000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 441.3411139999989
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2826.0055890000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 442.4955050000026
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2825.1781899999987
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 443.30663099999947
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2824.375027000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 443.8758999999991
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2823.4528549999995
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 444.5654340000001
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2823.1034440000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 445.77129799999966
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2822.847898
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 446.7271330000003
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2822.555616999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 448.66645999999673
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2822.2292529999977
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 450.35911000000124
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2818.7728549999993
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 448.4235550000012
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2817.3856149999992
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 449.7320140000011
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2816.4916589999993
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 450.15259199999855
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2893.4231349999973
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 541.1428979999982
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2892.6506320000008
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 543.0552669999997
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2891.8348970000006
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 545.488784000001
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2891.308509999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 546.2491359999985
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2890.175070999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 546.6859880000011
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2889.382802
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 547.6849140000013
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2888.5524710000027
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 548.8720600000015
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2887.5196020000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 549.8684020000001
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2887.5641600000017
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 551.9521590000004
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2887.5967060000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 562.0336119999993
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2887.6994410000007
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 569.437246999998
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2887.650902000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 571.3728719999999
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2887.7014670000026
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 571.138977999999
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2884.803581
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 573.5538479999996
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2884.899612000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 575.7603830000007
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2884.8953519999995
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 580.9709610000027
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2884.9172120000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 583.2301579999985
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2877.5817400000014
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 577.0601119999992
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2877.046903000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 579.2165719999975
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2877.0645729999997
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 581.586045
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2876.3429829999986
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 583.3254889999989
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2876.467718
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 585.5962089999994
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2876.481266999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 596.2790569999997
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2876.576739
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 598.1898900000015
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2876.596153999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 613.961374999999
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2871.7509800000007
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 617.6923170000009
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2871.771163999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 620.0782030000009
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2872.0246860000007
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 687.6853330000013
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2872.0554159999992
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 687.8380739999993
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2872.077065999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 731.9383400000006
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2871.9613409999984
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 732.0563009999969
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2871.9851560000025
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 732.2179109999997
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2872.201033000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 732.367929
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2872.224919
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 790.749917000001
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2872.2520870000008
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 790.8338660000009
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2872.2726189999994
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 790.8863149999997
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2872.3067020000017
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 790.9623720000018
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2872.3321939999987
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 791.0147519999991
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2872.417677999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 798.5975280000021
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2872.394701000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 798.6463459999977
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2872.4241040000015
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 798.7137430000002
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2872.4535069999984
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 798.7713609999992
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2872.738315999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 798.8669020000016
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2872.8653550000017
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 798.9234729999989
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2872.8924540000007
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 799.0290710000008
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2872.922415000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 799.1207020000002
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2872.947279
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 799.1755269999994
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2872.9314250000025
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 799.194663000002
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2872.958942000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 799.9179289999993
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2873.2698009999986
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 807.9994350000015
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2873.2976689999996
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 840.7289259999998
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2873.375609999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 842.4905089999993
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2873.415348999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 844.2083710000006
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2873.4376279999997
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 845.4418920000026
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2873.4623520000023
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 847.0383719999991
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2873.482117000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 848.4210710000007
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2873.509285
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 849.870049000001
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2873.1703500000003
+        }
+      ]
+    },
+    {
+      "users": 150,
+      "repeat": 3,
+      "wallMs": 2516.978965000002,
+      "requests": [
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 263.01825199999803
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2401.7341810000034
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 269.8390739999995
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2401.9412569999986
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 274.29202799999985
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2401.9984559999975
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 276.48536500000046
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2402.1373690000037
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 281.00264099999913
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2402.1979210000027
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 287.16738199999963
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2402.3281730000017
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 291.08354300000065
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2402.388865000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 371.5767539999979
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2475.0147249999973
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 372.9362660000006
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2475.191700000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 376.17413600000145
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2475.255605000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 377.74987599999804
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2475.316713999997
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 379.3723370000007
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2475.3757299999997
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 382.517111000001
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2475.413303999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 384.17449300000226
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2475.544116000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 385.4159760000002
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2475.6244320000005
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 386.60731300000043
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2475.7083810000004
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 390.22246099999757
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2475.7648119999976
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 391.5160450000003
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2478.396120000005
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 394.88716999999815
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2478.486772
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 397.45855400000073
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2478.548999999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 399.3818879999999
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2478.6197479999973
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 403.344003000002
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2478.884444000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 404.70232899999974
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2479.808712000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 410.1509269999988
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2479.8747810000023
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 411.69816999999966
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2488.10729
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 432.6416969999991
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2488.5860459999967
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 436.63391200000115
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2488.908009999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 447.2063510000007
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2489.2374469999995
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 451.97561100000166
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2489.5468409999994
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 453.3978410000018
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2489.8493199999975
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 456.61308199999985
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2490.295181000005
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 458.071767999998
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2490.6533230000023
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 476.2049169999991
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2490.8480380000037
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 477.7974180000019
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2491.092549000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 492.8295139999973
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2491.3932120000027
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 497.7168739999979
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2491.717552000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 505.1812060000011
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2492.0154210000037
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 516.933527000001
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2492.314408000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 522.6595300000008
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2494.290471999997
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 527.374455000001
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2494.3605229999994
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 534.5039020000004
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2494.552373999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 537.7358349999995
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2494.6334590000006
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 542.8727350000008
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2494.6930329999996
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 546.1146570000019
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2494.7539340000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 550.6147520000013
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2494.812948999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 557.6256100000028
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2494.8722449999987
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 559.6024420000031
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2494.922249999996
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 563.3021660000013
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2497.764336000004
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 569.8853209999979
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2497.8254460000026
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 571.1105309999984
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2498.312163999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 573.475397000002
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2498.3762779999997
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 581.3611449999989
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2498.443255000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 585.5336889999999
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2498.5097440000027
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 586.8594679999987
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2498.564778
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 590.301621999999
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2498.5996279999963
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 591.8177179999984
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2498.651937999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 593.3696400000008
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2498.7088589999985
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 651.7593470000029
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2498.7599819999996
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 653.5627650000024
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2498.8186490000007
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 655.0630060000003
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2498.8716570000033
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 660.5565809999971
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2498.9514850000014
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 661.9146980000005
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2500.372389
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 663.5485439999975
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2500.451936999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 665.8073919999988
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2500.609077000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 672.3922229999989
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2500.639667000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 674.6716730000007
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2500.6891149999974
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 676.6835659999997
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2500.750573999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 678.7108220000009
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2500.806377000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 680.016348000001
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2500.8869730000006
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 681.4196520000005
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2502.3615839999984
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 685.4168269999973
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2502.548546000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 687.7406259999989
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2502.617199000004
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 692.9589599999999
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2502.5824890000004
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 694.3664530000024
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2502.6401770000048
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 696.2571019999996
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2502.6935360000025
+        }
+      ]
+    },
+    {
+      "users": 150,
+      "repeat": 4,
+      "wallMs": 2144.1187370000043,
+      "requests": [
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 257.65323199999693
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2068.9177629999976
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 260.94892999999865
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2069.029018000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 262.36585300000297
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2069.0881730000037
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 263.7044139999998
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2069.1484459999992
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 265.02397900000506
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2069.204457999993
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 266.2223710000035
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2069.2829580000034
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 267.3601409999974
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2069.320323
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 268.51760600000125
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2069.3692819999997
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 269.68764199999714
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2069.419916000006
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 270.8994440000024
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2069.4743219999946
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 272.2249440000014
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2069.6942500000005
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 273.3838770000002
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2069.751379000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 274.54762800000026
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2069.811161999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 275.7534919999962
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2069.8694099999993
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 276.8813450000016
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2069.924512999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 277.9914590000044
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2069.986321999997
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 354.84231400000135
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2117.8891129999975
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 355.0699240000031
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2118.073701000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 355.85828200000105
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2118.131948000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 356.5788259999972
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2118.2054209999988
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 357.72630399999616
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2118.262481000005
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 358.7415739999997
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2118.316536999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 359.45101300000533
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2118.4706050000023
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 356.6748560000051
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2113.949416000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 358.85667100000137
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2113.991041000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 359.02079599999706
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2114.0187670000014
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 367.5005400000009
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2114.0595540000068
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 371.92925999999716
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2114.141058000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 372.0673339999994
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2114.1956740000023
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 372.26861500000086
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2114.3630820000035
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 372.39055599999847
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2114.4243309999947
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 376.1995819999938
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2114.4776889999994
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 376.31034999999974
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2114.5229460000046
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 376.40540200000396
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2117.753485000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 376.5108610000025
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2117.8433710000027
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 377.2907689999993
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2118.064344999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 377.42374500000005
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2118.1403319999954
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 377.5880099999995
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2118.2615060000026
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 377.83629199999996
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2118.3184249999977
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 379.1731779999973
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2118.369338999997
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 379.69264999999723
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2118.775461999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 380.358229999998
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2118.852355999996
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 381.13213100000576
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2118.9099050000004
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 384.90155799999775
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2118.940146000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 389.4506140000012
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2118.996855999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 389.6210250000004
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2119.055102999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 390.31188600000314
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2119.0692109999945
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 390.5728089999975
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2119.117750000005
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 390.69028100000287
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2119.1829810000054
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 390.79720700000325
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2119.2300529999993
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 390.883808999999
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2119.368058
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 390.96796700000414
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2119.418553000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 392.58602899999823
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2119.4741460000005
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 401.69587299999694
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2123.77953
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 404.24155600000086
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2123.980601000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 404.482855000002
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2124.0377299999964
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 404.57092399999965
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2124.104149000006
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 404.6799450000035
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2124.1544330000033
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 404.769690000001
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2124.3830910000033
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 404.85761900000216
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2124.434773999994
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 404.9559539999973
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2124.4812870000023
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 405.16791999999987
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2124.542607000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 409.30205299999943
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2124.5886320000063
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 410.0984430000026
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2124.6458319999947
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 411.1199990000023
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2124.6945109999942
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 411.82098699999915
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2124.7547829999967
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 458.947623
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2124.6876669999983
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 458.9031350000005
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2124.6018330000006
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 459.7204070000007
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2124.685013000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 460.8229080000019
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2124.751989000004
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 461.47193400000106
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2124.816802000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 462.14729100000113
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2124.9705209999956
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 462.8433909999949
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2125.0262539999967
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 464.533878000002
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2125.0883419999955
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 465.4144959999976
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2125.1405120000054
+        }
+      ]
+    },
+    {
+      "users": 150,
+      "repeat": 5,
+      "wallMs": 2303.0429930000028,
+      "requests": [
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 168.96861100000388
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2069.5812559999977
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 173.35340400000132
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2069.785050000006
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 173.75114499999472
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2069.835196
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 174.6529939999964
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2069.8839450000014
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 175.1835030000002
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2069.928083999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 175.87764700000116
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2069.966425999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 176.78068299999723
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2070.085853000004
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 177.42077199999767
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2118.8230459999977
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 177.95260700000654
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2126.5791790000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 178.6917969999995
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2132.0879159999968
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 179.41730000000098
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2132.2841679999983
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 180.186732999995
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2132.3417869999976
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 181.18321599999763
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2139.6201409999994
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 181.65352100000018
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2139.706882999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 182.28543799999898
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2139.756398999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 182.98433099999966
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2139.811713999996
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 183.78700700000627
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2139.851591999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 184.43659300000581
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2139.902087000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 185.197156000002
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2139.9551659999997
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 185.91944499999954
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2140.005591000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 186.6744899999976
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2140.0565050000005
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 187.30668600000354
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2140.0976410000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 187.91995499999757
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2140.146179999996
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 193.48889200000121
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2140.2021920000043
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 193.65294699999504
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2140.248287000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 193.93160999999964
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2159.166044999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 194.02799000000232
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2160.0595140000005
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 194.11396399999649
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2160.682839000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 194.30120600000373
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2162.1746330000024
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 195.56874000000244
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2193.0529190000016
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 286.8265209999954
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2192.7801929999987
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 286.92353
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2192.7651069999993
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 287.0419089999996
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2192.798351000005
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 290.8364100000035
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2192.5626390000034
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 290.94473299999663
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2192.608944000007
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 291.0270040000032
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2192.730116999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 291.22039300000324
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2192.778376999995
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 291.2530079999997
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2192.5877129999935
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 291.2687220000007
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2192.622073999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 293.43482299999596
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2192.934610000004
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 293.69232499999634
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2193.0024249999988
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 293.8718149999986
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2193.0450280000005
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 294.0010900000052
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2193.1674579999963
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 294.3759229999996
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2193.2113880000034
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 295.07153500000277
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2193.2548289999977
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 296.0803090000045
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2193.2880730000034
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 296.543491000004
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2193.323483
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 297.21256300000096
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2193.365945999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 297.8779330000034
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2193.721783000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 298.5472130000053
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2193.7650839999988
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 476.54131800000323
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2193.8042639999985
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 476.7673910000012
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2253.5049440000003
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 496.1456739999994
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2253.6342189999996
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 496.86335300000064
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2253.794292999999
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 501.53023199999734
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2256.3242640000026
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 501.9953699999969
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2256.443972000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 503.0761510000011
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2256.4916720000037
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 503.37911899999744
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2256.5358820000038
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 504.06495200000063
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2256.6030679999967
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 505.0309850000049
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2256.6538419999997
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 506.0934680000064
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2285.282637999997
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 506.33141500000056
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2286.724632999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 507.02094999999827
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2286.621339999998
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 507.45598600000085
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2286.424669
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 508.1580920000051
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2286.2939979999937
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 508.78372300000046
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2286.194964000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 509.52172700000665
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2286.083988000006
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 512.6663629999966
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2286.0116329999946
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 512.6157999999996
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2285.9017740000054
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 512.5495210000008
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2285.779064000002
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 512.5610440000019
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2285.664527000001
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 512.5419790000014
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2285.5515240000022
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 513.0652229999978
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2285.2665750000015
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 513.4536060000028
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2285.1544809999978
+        },
+        {
+          "route": "/api/config",
+          "status": 200,
+          "ms": 513.9971739999964
+        },
+        {
+          "route": "/api/campaigns",
+          "status": 200,
+          "ms": 2285.0394549999983
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2340 @@
+{
+  "fixed": {
+    "baseline": {
+      "f1": 0.7302055546838224,
+      "auc": 0.7296733358620866
+    },
+    "logistic_regression": {
+      "f1": 0.7630561265372957,
+      "auc": 0.8048540007302738
+    },
+    "gradient_boosting": {
+      "f1": 0.7565713509474972,
+      "auc": 0.7908272126250865
+    }
+  },
+  "paired_month_bootstrap_f1_gain": {
+    "logistic_regression": [
+      0.02476107471083445,
+      0.04241403234503211
+    ],
+    "gradient_boosting": [
+      0.019368144753598757,
+      0.03564544923237022
+    ]
+  },
+  "bootstrap": [
+    {
+      "logistic_regression": 0.03061584611162338,
+      "gradient_boosting": 0.022897855270302192
+    },
+    {
+      "logistic_regression": 0.030782900671975644,
+      "gradient_boosting": 0.024677420576158737
+    },
+    {
+      "logistic_regression": 0.02923487840777894,
+      "gradient_boosting": 0.024875407186810805
+    },
+    {
+      "logistic_regression": 0.03556669709882976,
+      "gradient_boosting": 0.029382999748756466
+    },
+    {
+      "logistic_regression": 0.04404108403706153,
+      "gradient_boosting": 0.037052275223406705
+    },
+    {
+      "logistic_regression": 0.02653608241226324,
+      "gradient_boosting": 0.020993472383964318
+    },
+    {
+      "logistic_regression": 0.02911722568249886,
+      "gradient_boosting": 0.024211236447228113
+    },
+    {
+      "logistic_regression": 0.03222593880807545,
+      "gradient_boosting": 0.023506615397219988
+    },
+    {
+      "logistic_regression": 0.03654055920807209,
+      "gradient_boosting": 0.027330643778404773
+    },
+    {
+      "logistic_regression": 0.025467893654920304,
+      "gradient_boosting": 0.021000425480163565
+    },
+    {
+      "logistic_regression": 0.03629753816706116,
+      "gradient_boosting": 0.028413504767184516
+    },
+    {
+      "logistic_regression": 0.032899569951362784,
+      "gradient_boosting": 0.024328201491897405
+    },
+    {
+      "logistic_regression": 0.04296072398061346,
+      "gradient_boosting": 0.03763255589603054
+    },
+    {
+      "logistic_regression": 0.0317530515935478,
+      "gradient_boosting": 0.02621020117867079
+    },
+    {
+      "logistic_regression": 0.028894844038131695,
+      "gradient_boosting": 0.02135059450828114
+    },
+    {
+      "logistic_regression": 0.03483418050197595,
+      "gradient_boosting": 0.027709309295622542
+    },
+    {
+      "logistic_regression": 0.03155264056048657,
+      "gradient_boosting": 0.02515229148798459
+    },
+    {
+      "logistic_regression": 0.03394649678829076,
+      "gradient_boosting": 0.024841102704414864
+    },
+    {
+      "logistic_regression": 0.030344389217357493,
+      "gradient_boosting": 0.02653752365137263
+    },
+    {
+      "logistic_regression": 0.036408080594837355,
+      "gradient_boosting": 0.028157094552436424
+    },
+    {
+      "logistic_regression": 0.035988913798105426,
+      "gradient_boosting": 0.03135364923608552
+    },
+    {
+      "logistic_regression": 0.0321636487360043,
+      "gradient_boosting": 0.026601212855374423
+    },
+    {
+      "logistic_regression": 0.03243572550410645,
+      "gradient_boosting": 0.02746298527078883
+    },
+    {
+      "logistic_regression": 0.037027536799520644,
+      "gradient_boosting": 0.031244107319180814
+    },
+    {
+      "logistic_regression": 0.02994660870378163,
+      "gradient_boosting": 0.02610877386459809
+    },
+    {
+      "logistic_regression": 0.03211106978791267,
+      "gradient_boosting": 0.026760039247419876
+    },
+    {
+      "logistic_regression": 0.02856533572348663,
+      "gradient_boosting": 0.022064453008359353
+    },
+    {
+      "logistic_regression": 0.0333401939256317,
+      "gradient_boosting": 0.025752638839082298
+    },
+    {
+      "logistic_regression": 0.02796166402857969,
+      "gradient_boosting": 0.020329051157476186
+    },
+    {
+      "logistic_regression": 0.026426902337485236,
+      "gradient_boosting": 0.02013846245047335
+    },
+    {
+      "logistic_regression": 0.029840048926849216,
+      "gradient_boosting": 0.025703456834582084
+    },
+    {
+      "logistic_regression": 0.03876047588434506,
+      "gradient_boosting": 0.031242858725442524
+    },
+    {
+      "logistic_regression": 0.031831530651357465,
+      "gradient_boosting": 0.02900679105703885
+    },
+    {
+      "logistic_regression": 0.02728677898458942,
+      "gradient_boosting": 0.02258181489455957
+    },
+    {
+      "logistic_regression": 0.026306494071497655,
+      "gradient_boosting": 0.02036204695057997
+    },
+    {
+      "logistic_regression": 0.03910831607208365,
+      "gradient_boosting": 0.03206819521205373
+    },
+    {
+      "logistic_regression": 0.02361260413447408,
+      "gradient_boosting": 0.02061573832667185
+    },
+    {
+      "logistic_regression": 0.03282765728801129,
+      "gradient_boosting": 0.026415978933393758
+    },
+    {
+      "logistic_regression": 0.03182815328694799,
+      "gradient_boosting": 0.023818767433285815
+    },
+    {
+      "logistic_regression": 0.04569164087022426,
+      "gradient_boosting": 0.03870486408118701
+    },
+    {
+      "logistic_regression": 0.03105361764857395,
+      "gradient_boosting": 0.024574324398974556
+    },
+    {
+      "logistic_regression": 0.027606967670353533,
+      "gradient_boosting": 0.021236438373170907
+    },
+    {
+      "logistic_regression": 0.028814686315958293,
+      "gradient_boosting": 0.0199005993054282
+    },
+    {
+      "logistic_regression": 0.0265344569422572,
+      "gradient_boosting": 0.020620435777731427
+    },
+    {
+      "logistic_regression": 0.02951704453080428,
+      "gradient_boosting": 0.021595009957083522
+    },
+    {
+      "logistic_regression": 0.030390440970731736,
+      "gradient_boosting": 0.024229451890171227
+    },
+    {
+      "logistic_regression": 0.03521361607031348,
+      "gradient_boosting": 0.032267487210447254
+    },
+    {
+      "logistic_regression": 0.030048694133323894,
+      "gradient_boosting": 0.023548610225998412
+    },
+    {
+      "logistic_regression": 0.030293533549250573,
+      "gradient_boosting": 0.022599396467513744
+    },
+    {
+      "logistic_regression": 0.03486522001403547,
+      "gradient_boosting": 0.026019911030014997
+    },
+    {
+      "logistic_regression": 0.02555016011711897,
+      "gradient_boosting": 0.020759413774066315
+    },
+    {
+      "logistic_regression": 0.03434149123248653,
+      "gradient_boosting": 0.026230488553123155
+    },
+    {
+      "logistic_regression": 0.023738151310539246,
+      "gradient_boosting": 0.022044341332486783
+    },
+    {
+      "logistic_regression": 0.027803155601925922,
+      "gradient_boosting": 0.02336571286103928
+    },
+    {
+      "logistic_regression": 0.028815342014945178,
+      "gradient_boosting": 0.02088484168009186
+    },
+    {
+      "logistic_regression": 0.028612329537134884,
+      "gradient_boosting": 0.021652393820492555
+    },
+    {
+      "logistic_regression": 0.03203449634200228,
+      "gradient_boosting": 0.02650724127787185
+    },
+    {
+      "logistic_regression": 0.03185188332704614,
+      "gradient_boosting": 0.02304064127176053
+    },
+    {
+      "logistic_regression": 0.03130211616654743,
+      "gradient_boosting": 0.021821267366835984
+    },
+    {
+      "logistic_regression": 0.033146454498534594,
+      "gradient_boosting": 0.023598408334142618
+    },
+    {
+      "logistic_regression": 0.03586779565405607,
+      "gradient_boosting": 0.02888665279237912
+    },
+    {
+      "logistic_regression": 0.04013661120470424,
+      "gradient_boosting": 0.031017647357957645
+    },
+    {
+      "logistic_regression": 0.0295084273869074,
+      "gradient_boosting": 0.023054819018295314
+    },
+    {
+      "logistic_regression": 0.030438723906054066,
+      "gradient_boosting": 0.025113961572734933
+    },
+    {
+      "logistic_regression": 0.03238082135405196,
+      "gradient_boosting": 0.027434473774856194
+    },
+    {
+      "logistic_regression": 0.0374811352616059,
+      "gradient_boosting": 0.028861020684720073
+    },
+    {
+      "logistic_regression": 0.0332028982807987,
+      "gradient_boosting": 0.026892497826148
+    },
+    {
+      "logistic_regression": 0.024726433141176063,
+      "gradient_boosting": 0.0191025418723324
+    },
+    {
+      "logistic_regression": 0.03040021573776086,
+      "gradient_boosting": 0.024400877374707308
+    },
+    {
+      "logistic_regression": 0.04012672997020583,
+      "gradient_boosting": 0.0321099563946875
+    },
+    {
+      "logistic_regression": 0.02834502797803573,
+      "gradient_boosting": 0.02176673679047547
+    },
+    {
+      "logistic_regression": 0.033613504762455615,
+      "gradient_boosting": 0.02997837216541699
+    },
+    {
+      "logistic_regression": 0.032182059946870734,
+      "gradient_boosting": 0.024546864082958697
+    },
+    {
+      "logistic_regression": 0.037664757126830484,
+      "gradient_boosting": 0.03128060608680616
+    },
+    {
+      "logistic_regression": 0.02964834699753971,
+      "gradient_boosting": 0.020608157326046928
+    },
+    {
+      "logistic_regression": 0.027429898646707196,
+      "gradient_boosting": 0.021348899636620455
+    },
+    {
+      "logistic_regression": 0.029754056365070225,
+      "gradient_boosting": 0.020278881439786733
+    },
+    {
+      "logistic_regression": 0.030767439372756278,
+      "gradient_boosting": 0.02454073000015977
+    },
+    {
+      "logistic_regression": 0.035535298179201535,
+      "gradient_boosting": 0.029351780395023397
+    },
+    {
+      "logistic_regression": 0.03334047191395306,
+      "gradient_boosting": 0.029471831357338774
+    },
+    {
+      "logistic_regression": 0.031967964797260495,
+      "gradient_boosting": 0.024020513744316907
+    },
+    {
+      "logistic_regression": 0.0338068316347675,
+      "gradient_boosting": 0.026375349788133384
+    },
+    {
+      "logistic_regression": 0.02985001737320825,
+      "gradient_boosting": 0.024040941103604996
+    },
+    {
+      "logistic_regression": 0.03382117043065369,
+      "gradient_boosting": 0.025022700713822732
+    },
+    {
+      "logistic_regression": 0.03549699072125545,
+      "gradient_boosting": 0.029328585192281653
+    },
+    {
+      "logistic_regression": 0.040188005850448794,
+      "gradient_boosting": 0.033542760435794294
+    },
+    {
+      "logistic_regression": 0.03414838394079811,
+      "gradient_boosting": 0.029596354051002582
+    },
+    {
+      "logistic_regression": 0.0360971650446007,
+      "gradient_boosting": 0.03074278427099164
+    },
+    {
+      "logistic_regression": 0.028333892966685092,
+      "gradient_boosting": 0.020637366631763854
+    },
+    {
+      "logistic_regression": 0.03446828482793318,
+      "gradient_boosting": 0.02910868578451642
+    },
+    {
+      "logistic_regression": 0.02981032701141406,
+      "gradient_boosting": 0.023337519771325144
+    },
+    {
+      "logistic_regression": 0.029307209231437925,
+      "gradient_boosting": 0.024190974435703727
+    },
+    {
+      "logistic_regression": 0.035517100141632674,
+      "gradient_boosting": 0.027941810785695242
+    },
+    {
+      "logistic_regression": 0.03728695890151834,
+      "gradient_boosting": 0.030615600193287906
+    },
+    {
+      "logistic_regression": 0.041173707349735245,
+      "gradient_boosting": 0.03494463454730079
+    },
+    {
+      "logistic_regression": 0.028688123261613185,
+      "gradient_boosting": 0.026193583062779968
+    },
+    {
+      "logistic_regression": 0.03322665621638787,
+      "gradient_boosting": 0.02526932237667756
+    },
+    {
+      "logistic_regression": 0.028061422801302638,
+      "gradient_boosting": 0.022285605606056857
+    },
+    {
+      "logistic_regression": 0.03481328148631102,
+      "gradient_boosting": 0.02915740823999613
+    },
+    {
+      "logistic_regression": 0.03147849280161874,
+      "gradient_boosting": 0.025084535643924433
+    },
+    {
+      "logistic_regression": 0.02916465814360436,
+      "gradient_boosting": 0.02506622341093112
+    },
+    {
+      "logistic_regression": 0.026319772051004664,
+      "gradient_boosting": 0.019627340618277422
+    },
+    {
+      "logistic_regression": 0.032131022425403555,
+      "gradient_boosting": 0.02552550638457085
+    },
+    {
+      "logistic_regression": 0.025378711380148578,
+      "gradient_boosting": 0.020288063210080476
+    },
+    {
+      "logistic_regression": 0.026867763926120003,
+      "gradient_boosting": 0.019338686473780897
+    },
+    {
+      "logistic_regression": 0.03261318281544412,
+      "gradient_boosting": 0.02495957065383081
+    },
+    {
+      "logistic_regression": 0.04014011997733691,
+      "gradient_boosting": 0.035763011151693225
+    },
+    {
+      "logistic_regression": 0.030528137543913036,
+      "gradient_boosting": 0.020634705933877173
+    },
+    {
+      "logistic_regression": 0.027636888177909213,
+      "gradient_boosting": 0.022079644213083727
+    },
+    {
+      "logistic_regression": 0.03819911358734085,
+      "gradient_boosting": 0.02947971413049444
+    },
+    {
+      "logistic_regression": 0.03798052270835528,
+      "gradient_boosting": 0.030026245737292734
+    },
+    {
+      "logistic_regression": 0.03874926097301634,
+      "gradient_boosting": 0.03344731741226481
+    },
+    {
+      "logistic_regression": 0.03580305160199637,
+      "gradient_boosting": 0.029521681054099913
+    },
+    {
+      "logistic_regression": 0.037937934528558204,
+      "gradient_boosting": 0.03299967302194784
+    },
+    {
+      "logistic_regression": 0.035054142324348114,
+      "gradient_boosting": 0.02738221850662803
+    },
+    {
+      "logistic_regression": 0.028202243142066874,
+      "gradient_boosting": 0.021096715518675868
+    },
+    {
+      "logistic_regression": 0.03243336438633637,
+      "gradient_boosting": 0.027561967361534823
+    },
+    {
+      "logistic_regression": 0.032925538633067464,
+      "gradient_boosting": 0.024275276516841138
+    },
+    {
+      "logistic_regression": 0.03025819780674588,
+      "gradient_boosting": 0.024546474182192024
+    },
+    {
+      "logistic_regression": 0.036048985094041974,
+      "gradient_boosting": 0.03168583432131811
+    },
+    {
+      "logistic_regression": 0.03147968251848221,
+      "gradient_boosting": 0.026188846435463042
+    },
+    {
+      "logistic_regression": 0.03331136392590661,
+      "gradient_boosting": 0.029476430424341893
+    },
+    {
+      "logistic_regression": 0.029473379317166093,
+      "gradient_boosting": 0.02223159697214616
+    },
+    {
+      "logistic_regression": 0.027384425173902494,
+      "gradient_boosting": 0.0247315457547167
+    },
+    {
+      "logistic_regression": 0.031785260173262,
+      "gradient_boosting": 0.026126163918844147
+    },
+    {
+      "logistic_regression": 0.03138236662084071,
+      "gradient_boosting": 0.02541630123694094
+    },
+    {
+      "logistic_regression": 0.03553012957489443,
+      "gradient_boosting": 0.02514281339223079
+    },
+    {
+      "logistic_regression": 0.029631585124638815,
+      "gradient_boosting": 0.021293004858821463
+    },
+    {
+      "logistic_regression": 0.03368858477006931,
+      "gradient_boosting": 0.02670542141099852
+    },
+    {
+      "logistic_regression": 0.03931392616309137,
+      "gradient_boosting": 0.030576520259208984
+    },
+    {
+      "logistic_regression": 0.0340305048935452,
+      "gradient_boosting": 0.02977685491834592
+    },
+    {
+      "logistic_regression": 0.026854293055856404,
+      "gradient_boosting": 0.023800141763712146
+    },
+    {
+      "logistic_regression": 0.02934861440831793,
+      "gradient_boosting": 0.021577577919964286
+    },
+    {
+      "logistic_regression": 0.033838586315121044,
+      "gradient_boosting": 0.02371126458406303
+    },
+    {
+      "logistic_regression": 0.034817801409123716,
+      "gradient_boosting": 0.031118913935787917
+    },
+    {
+      "logistic_regression": 0.029291947644815908,
+      "gradient_boosting": 0.02660497356404201
+    },
+    {
+      "logistic_regression": 0.04091963866713644,
+      "gradient_boosting": 0.030856135991984335
+    },
+    {
+      "logistic_regression": 0.03153674501970816,
+      "gradient_boosting": 0.028349244544414898
+    },
+    {
+      "logistic_regression": 0.03521652776977191,
+      "gradient_boosting": 0.026942902314532002
+    },
+    {
+      "logistic_regression": 0.031156331557910644,
+      "gradient_boosting": 0.025062649082673527
+    },
+    {
+      "logistic_regression": 0.03384976605968493,
+      "gradient_boosting": 0.024826441001522204
+    },
+    {
+      "logistic_regression": 0.03723168499605023,
+      "gradient_boosting": 0.02970887724403104
+    },
+    {
+      "logistic_regression": 0.03610589422064958,
+      "gradient_boosting": 0.032463167591022635
+    },
+    {
+      "logistic_regression": 0.03360139101956572,
+      "gradient_boosting": 0.02843145972674388
+    },
+    {
+      "logistic_regression": 0.032340053858952,
+      "gradient_boosting": 0.027900241035825668
+    },
+    {
+      "logistic_regression": 0.030104535733187165,
+      "gradient_boosting": 0.0258436514545084
+    },
+    {
+      "logistic_regression": 0.03264379301574394,
+      "gradient_boosting": 0.025369137812742193
+    },
+    {
+      "logistic_regression": 0.041370820796039265,
+      "gradient_boosting": 0.03433991163926431
+    },
+    {
+      "logistic_regression": 0.024958976558241308,
+      "gradient_boosting": 0.01897998917014654
+    },
+    {
+      "logistic_regression": 0.03439875867679676,
+      "gradient_boosting": 0.026145314976746548
+    },
+    {
+      "logistic_regression": 0.032470769333428406,
+      "gradient_boosting": 0.025484922031697166
+    },
+    {
+      "logistic_regression": 0.03084169993211283,
+      "gradient_boosting": 0.02565101795492708
+    },
+    {
+      "logistic_regression": 0.03595879820711678,
+      "gradient_boosting": 0.029765959488824212
+    },
+    {
+      "logistic_regression": 0.029121434151688885,
+      "gradient_boosting": 0.025389160991934334
+    },
+    {
+      "logistic_regression": 0.038025157769840945,
+      "gradient_boosting": 0.03044864481580556
+    },
+    {
+      "logistic_regression": 0.04552516523153993,
+      "gradient_boosting": 0.04128872350145374
+    },
+    {
+      "logistic_regression": 0.029368863465875528,
+      "gradient_boosting": 0.024289787639417137
+    },
+    {
+      "logistic_regression": 0.033189594450751536,
+      "gradient_boosting": 0.025942681277527746
+    },
+    {
+      "logistic_regression": 0.030806191140741457,
+      "gradient_boosting": 0.025112354690288274
+    },
+    {
+      "logistic_regression": 0.03390874779784481,
+      "gradient_boosting": 0.027557650468887585
+    },
+    {
+      "logistic_regression": 0.03513331098598105,
+      "gradient_boosting": 0.027904266175247883
+    },
+    {
+      "logistic_regression": 0.046035101406519896,
+      "gradient_boosting": 0.037874393721713084
+    },
+    {
+      "logistic_regression": 0.027830439758242842,
+      "gradient_boosting": 0.02167961286876241
+    },
+    {
+      "logistic_regression": 0.027006725834923473,
+      "gradient_boosting": 0.019754253710604908
+    },
+    {
+      "logistic_regression": 0.027179841192656262,
+      "gradient_boosting": 0.022409364662595688
+    },
+    {
+      "logistic_regression": 0.03584391583469737,
+      "gradient_boosting": 0.031716296407737876
+    },
+    {
+      "logistic_regression": 0.03157045005185666,
+      "gradient_boosting": 0.0251604897545864
+    },
+    {
+      "logistic_regression": 0.03482409965528355,
+      "gradient_boosting": 0.028016227838483676
+    },
+    {
+      "logistic_regression": 0.03091610336374151,
+      "gradient_boosting": 0.025715046354168547
+    },
+    {
+      "logistic_regression": 0.02960566442763335,
+      "gradient_boosting": 0.021374651924648602
+    },
+    {
+      "logistic_regression": 0.032148992350396144,
+      "gradient_boosting": 0.023595704666930728
+    },
+    {
+      "logistic_regression": 0.04351777558540226,
+      "gradient_boosting": 0.034609690250350655
+    },
+    {
+      "logistic_regression": 0.040321028069321696,
+      "gradient_boosting": 0.03292189701580084
+    },
+    {
+      "logistic_regression": 0.028682604602992656,
+      "gradient_boosting": 0.022945613857680014
+    },
+    {
+      "logistic_regression": 0.02455810857230689,
+      "gradient_boosting": 0.020182010747392343
+    },
+    {
+      "logistic_regression": 0.03687384571604568,
+      "gradient_boosting": 0.030750997310522887
+    },
+    {
+      "logistic_regression": 0.02501371171997646,
+      "gradient_boosting": 0.020117735276097393
+    },
+    {
+      "logistic_regression": 0.03223246528255208,
+      "gradient_boosting": 0.02359375438429301
+    },
+    {
+      "logistic_regression": 0.036316840194613675,
+      "gradient_boosting": 0.02942201834939273
+    },
+    {
+      "logistic_regression": 0.03271137636127597,
+      "gradient_boosting": 0.02745601782202156
+    },
+    {
+      "logistic_regression": 0.0349820689978918,
+      "gradient_boosting": 0.031480125542685644
+    },
+    {
+      "logistic_regression": 0.032238727284232827,
+      "gradient_boosting": 0.02505393346884799
+    },
+    {
+      "logistic_regression": 0.03795753988501249,
+      "gradient_boosting": 0.029549560454749546
+    },
+    {
+      "logistic_regression": 0.028135345084758234,
+      "gradient_boosting": 0.023582503787928588
+    },
+    {
+      "logistic_regression": 0.03006452762814804,
+      "gradient_boosting": 0.02172381455321437
+    },
+    {
+      "logistic_regression": 0.03546499552811333,
+      "gradient_boosting": 0.024925903800816274
+    },
+    {
+      "logistic_regression": 0.027976367349874964,
+      "gradient_boosting": 0.021488409109634454
+    },
+    {
+      "logistic_regression": 0.03717982673060949,
+      "gradient_boosting": 0.02988935179901142
+    },
+    {
+      "logistic_regression": 0.0389994642864413,
+      "gradient_boosting": 0.030830512429885548
+    },
+    {
+      "logistic_regression": 0.0372129182039026,
+      "gradient_boosting": 0.030968298837460217
+    },
+    {
+      "logistic_regression": 0.03141657457193392,
+      "gradient_boosting": 0.027757003974021255
+    },
+    {
+      "logistic_regression": 0.03114556599781082,
+      "gradient_boosting": 0.024017674904987962
+    },
+    {
+      "logistic_regression": 0.03771509299995368,
+      "gradient_boosting": 0.033031034403941395
+    },
+    {
+      "logistic_regression": 0.03951640787287136,
+      "gradient_boosting": 0.035610843128743075
+    },
+    {
+      "logistic_regression": 0.032563769971044376,
+      "gradient_boosting": 0.02873713124672217
+    },
+    {
+      "logistic_regression": 0.02850725627007933,
+      "gradient_boosting": 0.023101570975745056
+    },
+    {
+      "logistic_regression": 0.03422261174065022,
+      "gradient_boosting": 0.023900207607354673
+    },
+    {
+      "logistic_regression": 0.030347175913236546,
+      "gradient_boosting": 0.02606240479550148
+    },
+    {
+      "logistic_regression": 0.03865285814700359,
+      "gradient_boosting": 0.029871140531784857
+    },
+    {
+      "logistic_regression": 0.032498421225672924,
+      "gradient_boosting": 0.024784809832250176
+    },
+    {
+      "logistic_regression": 0.03233024953512975,
+      "gradient_boosting": 0.027659912108690565
+    },
+    {
+      "logistic_regression": 0.027923972721861978,
+      "gradient_boosting": 0.020668026272154583
+    },
+    {
+      "logistic_regression": 0.03295057671554236,
+      "gradient_boosting": 0.027399656431797537
+    },
+    {
+      "logistic_regression": 0.03999613594759199,
+      "gradient_boosting": 0.03239154053056725
+    },
+    {
+      "logistic_regression": 0.0351043189081347,
+      "gradient_boosting": 0.025066553730259566
+    },
+    {
+      "logistic_regression": 0.03625840029876248,
+      "gradient_boosting": 0.029585804967915963
+    },
+    {
+      "logistic_regression": 0.0320601577170182,
+      "gradient_boosting": 0.02567873318009206
+    },
+    {
+      "logistic_regression": 0.032662337634721816,
+      "gradient_boosting": 0.02620116907030945
+    },
+    {
+      "logistic_regression": 0.02858826310385898,
+      "gradient_boosting": 0.022799995511932236
+    },
+    {
+      "logistic_regression": 0.025101305496841864,
+      "gradient_boosting": 0.019526451846276882
+    },
+    {
+      "logistic_regression": 0.03149226178082809,
+      "gradient_boosting": 0.02266162247444714
+    },
+    {
+      "logistic_regression": 0.02647800166982195,
+      "gradient_boosting": 0.0209979257358468
+    },
+    {
+      "logistic_regression": 0.03709720594602661,
+      "gradient_boosting": 0.032611200322916756
+    },
+    {
+      "logistic_regression": 0.035021427509958625,
+      "gradient_boosting": 0.025507512414008615
+    },
+    {
+      "logistic_regression": 0.03578254606202069,
+      "gradient_boosting": 0.031113480541160143
+    },
+    {
+      "logistic_regression": 0.03506317039740803,
+      "gradient_boosting": 0.028880008764656018
+    },
+    {
+      "logistic_regression": 0.029228303249421383,
+      "gradient_boosting": 0.02312276464249352
+    },
+    {
+      "logistic_regression": 0.03579372110658818,
+      "gradient_boosting": 0.02991659985493722
+    },
+    {
+      "logistic_regression": 0.03816342277911511,
+      "gradient_boosting": 0.02998845074489176
+    },
+    {
+      "logistic_regression": 0.024799362761509514,
+      "gradient_boosting": 0.02277959972226451
+    },
+    {
+      "logistic_regression": 0.03332050217563365,
+      "gradient_boosting": 0.028487119066527122
+    },
+    {
+      "logistic_regression": 0.028094325632002093,
+      "gradient_boosting": 0.020906169272512876
+    },
+    {
+      "logistic_regression": 0.03272843330949393,
+      "gradient_boosting": 0.025614001863290436
+    },
+    {
+      "logistic_regression": 0.031119670692971058,
+      "gradient_boosting": 0.027673359626264715
+    },
+    {
+      "logistic_regression": 0.03771395621612195,
+      "gradient_boosting": 0.03070010613889318
+    },
+    {
+      "logistic_regression": 0.03206100311011739,
+      "gradient_boosting": 0.023781544811918298
+    },
+    {
+      "logistic_regression": 0.03382916015550619,
+      "gradient_boosting": 0.0269598508409038
+    },
+    {
+      "logistic_regression": 0.028784358375481878,
+      "gradient_boosting": 0.020376446900252865
+    },
+    {
+      "logistic_regression": 0.03583379647569973,
+      "gradient_boosting": 0.025783714258058588
+    },
+    {
+      "logistic_regression": 0.03445703699322511,
+      "gradient_boosting": 0.02579782436991629
+    },
+    {
+      "logistic_regression": 0.040111118939208934,
+      "gradient_boosting": 0.029768712917166984
+    },
+    {
+      "logistic_regression": 0.03282900780891129,
+      "gradient_boosting": 0.02856970587416996
+    },
+    {
+      "logistic_regression": 0.03553561843916353,
+      "gradient_boosting": 0.028453715476573604
+    },
+    {
+      "logistic_regression": 0.039444331202815985,
+      "gradient_boosting": 0.03188624641333315
+    },
+    {
+      "logistic_regression": 0.03366763064818479,
+      "gradient_boosting": 0.027135382609794534
+    },
+    {
+      "logistic_regression": 0.038335719729018725,
+      "gradient_boosting": 0.028959704496148597
+    },
+    {
+      "logistic_regression": 0.031137490639247756,
+      "gradient_boosting": 0.02552112282378627
+    },
+    {
+      "logistic_regression": 0.026289562771507513,
+      "gradient_boosting": 0.022464953461935333
+    },
+    {
+      "logistic_regression": 0.032306528375401045,
+      "gradient_boosting": 0.024085404690517453
+    },
+    {
+      "logistic_regression": 0.03378327345898824,
+      "gradient_boosting": 0.02692771631537605
+    },
+    {
+      "logistic_regression": 0.03524633996176385,
+      "gradient_boosting": 0.0297694413873415
+    },
+    {
+      "logistic_regression": 0.038691761261629654,
+      "gradient_boosting": 0.03151311631173259
+    },
+    {
+      "logistic_regression": 0.030836737037291617,
+      "gradient_boosting": 0.023453996343257955
+    },
+    {
+      "logistic_regression": 0.02616684019073512,
+      "gradient_boosting": 0.020724902050474947
+    },
+    {
+      "logistic_regression": 0.030270309203017542,
+      "gradient_boosting": 0.024950613503695096
+    },
+    {
+      "logistic_regression": 0.02973214362886356,
+      "gradient_boosting": 0.0194597523454888
+    },
+    {
+      "logistic_regression": 0.03261644534374686,
+      "gradient_boosting": 0.025360180006873345
+    },
+    {
+      "logistic_regression": 0.03468676093011025,
+      "gradient_boosting": 0.02545719695088322
+    },
+    {
+      "logistic_regression": 0.033680539813625954,
+      "gradient_boosting": 0.02398242437500142
+    },
+    {
+      "logistic_regression": 0.031003986621634616,
+      "gradient_boosting": 0.026709260816266567
+    },
+    {
+      "logistic_regression": 0.03614449226273431,
+      "gradient_boosting": 0.03164661413250358
+    },
+    {
+      "logistic_regression": 0.0301688397078409,
+      "gradient_boosting": 0.02310450744992909
+    },
+    {
+      "logistic_regression": 0.04098346148550147,
+      "gradient_boosting": 0.03365149836396775
+    },
+    {
+      "logistic_regression": 0.03449886348528819,
+      "gradient_boosting": 0.02800633251412643
+    },
+    {
+      "logistic_regression": 0.03289786193148325,
+      "gradient_boosting": 0.02811568826180766
+    },
+    {
+      "logistic_regression": 0.029358830958613358,
+      "gradient_boosting": 0.024296123829551597
+    },
+    {
+      "logistic_regression": 0.03588090689145007,
+      "gradient_boosting": 0.030506001224690604
+    },
+    {
+      "logistic_regression": 0.029350903182698507,
+      "gradient_boosting": 0.023480752213922318
+    },
+    {
+      "logistic_regression": 0.025409967735985473,
+      "gradient_boosting": 0.018392521962963815
+    },
+    {
+      "logistic_regression": 0.03292652329221202,
+      "gradient_boosting": 0.027734041707317858
+    },
+    {
+      "logistic_regression": 0.04273121421877413,
+      "gradient_boosting": 0.033455568206497865
+    },
+    {
+      "logistic_regression": 0.03806086571277323,
+      "gradient_boosting": 0.031892784330068036
+    },
+    {
+      "logistic_regression": 0.03237963113858533,
+      "gradient_boosting": 0.026566774725897857
+    },
+    {
+      "logistic_regression": 0.03333752454872119,
+      "gradient_boosting": 0.024568530395548627
+    },
+    {
+      "logistic_regression": 0.03268830030283987,
+      "gradient_boosting": 0.028270851709089273
+    },
+    {
+      "logistic_regression": 0.04636036757197082,
+      "gradient_boosting": 0.04208716829850889
+    },
+    {
+      "logistic_regression": 0.03630903702859423,
+      "gradient_boosting": 0.031466083129332745
+    },
+    {
+      "logistic_regression": 0.026435603987599254,
+      "gradient_boosting": 0.023438164679792206
+    },
+    {
+      "logistic_regression": 0.028869205534877485,
+      "gradient_boosting": 0.02473981260174196
+    },
+    {
+      "logistic_regression": 0.02706234802628893,
+      "gradient_boosting": 0.022161821415786376
+    },
+    {
+      "logistic_regression": 0.028288612376505706,
+      "gradient_boosting": 0.02263653082577044
+    },
+    {
+      "logistic_regression": 0.0351370598317603,
+      "gradient_boosting": 0.029509965388344606
+    },
+    {
+      "logistic_regression": 0.0265954621882325,
+      "gradient_boosting": 0.01921349595233368
+    },
+    {
+      "logistic_regression": 0.03333058634258512,
+      "gradient_boosting": 0.029133006876566614
+    },
+    {
+      "logistic_regression": 0.032628224422884156,
+      "gradient_boosting": 0.025941110325331862
+    },
+    {
+      "logistic_regression": 0.03721260750735078,
+      "gradient_boosting": 0.031389204627190526
+    },
+    {
+      "logistic_regression": 0.02952346285679619,
+      "gradient_boosting": 0.025339922802728565
+    },
+    {
+      "logistic_regression": 0.04519988839365585,
+      "gradient_boosting": 0.038878454878563784
+    },
+    {
+      "logistic_regression": 0.03355409337730486,
+      "gradient_boosting": 0.025543175592111944
+    },
+    {
+      "logistic_regression": 0.030937025864210876,
+      "gradient_boosting": 0.026361657613888534
+    },
+    {
+      "logistic_regression": 0.03941343367324379,
+      "gradient_boosting": 0.03178313401223842
+    },
+    {
+      "logistic_regression": 0.038542064124646,
+      "gradient_boosting": 0.03107009389666804
+    },
+    {
+      "logistic_regression": 0.02967367148720279,
+      "gradient_boosting": 0.02423157013085553
+    },
+    {
+      "logistic_regression": 0.0244437969678587,
+      "gradient_boosting": 0.01801618831059415
+    },
+    {
+      "logistic_regression": 0.02497505771787334,
+      "gradient_boosting": 0.019543572610701165
+    },
+    {
+      "logistic_regression": 0.035646764237882156,
+      "gradient_boosting": 0.029414659547552513
+    },
+    {
+      "logistic_regression": 0.03698977193925945,
+      "gradient_boosting": 0.029233843596782827
+    },
+    {
+      "logistic_regression": 0.03667522161323866,
+      "gradient_boosting": 0.02929428261928202
+    },
+    {
+      "logistic_regression": 0.031127473237591685,
+      "gradient_boosting": 0.023816750773140494
+    },
+    {
+      "logistic_regression": 0.029316086303053046,
+      "gradient_boosting": 0.02517760315665496
+    },
+    {
+      "logistic_regression": 0.03944854662582564,
+      "gradient_boosting": 0.03206046575549548
+    },
+    {
+      "logistic_regression": 0.03127524652415592,
+      "gradient_boosting": 0.023797219474678055
+    },
+    {
+      "logistic_regression": 0.03510279007657624,
+      "gradient_boosting": 0.02837732262539716
+    },
+    {
+      "logistic_regression": 0.023676882830670154,
+      "gradient_boosting": 0.01940070390497639
+    },
+    {
+      "logistic_regression": 0.029313895905736076,
+      "gradient_boosting": 0.0231047156881502
+    },
+    {
+      "logistic_regression": 0.02856381012329612,
+      "gradient_boosting": 0.022791877473259947
+    },
+    {
+      "logistic_regression": 0.03833976719833454,
+      "gradient_boosting": 0.034824409902921016
+    },
+    {
+      "logistic_regression": 0.02994867010231128,
+      "gradient_boosting": 0.022681667634994573
+    },
+    {
+      "logistic_regression": 0.032566273975828675,
+      "gradient_boosting": 0.02883003181381849
+    },
+    {
+      "logistic_regression": 0.037556908860371774,
+      "gradient_boosting": 0.029042451265311242
+    },
+    {
+      "logistic_regression": 0.03273929997508063,
+      "gradient_boosting": 0.025561416430463946
+    },
+    {
+      "logistic_regression": 0.035635595876889026,
+      "gradient_boosting": 0.029631393059792344
+    },
+    {
+      "logistic_regression": 0.029324417939218694,
+      "gradient_boosting": 0.024910932993333468
+    },
+    {
+      "logistic_regression": 0.023409087025145325,
+      "gradient_boosting": 0.020195686220080722
+    },
+    {
+      "logistic_regression": 0.0375260804769002,
+      "gradient_boosting": 0.028946902371729366
+    },
+    {
+      "logistic_regression": 0.034351757497625424,
+      "gradient_boosting": 0.025997294892866063
+    },
+    {
+      "logistic_regression": 0.031501716537087776,
+      "gradient_boosting": 0.023786877592408273
+    },
+    {
+      "logistic_regression": 0.03140627810747221,
+      "gradient_boosting": 0.024127006116908323
+    },
+    {
+      "logistic_regression": 0.029535774383817714,
+      "gradient_boosting": 0.02372660292256079
+    },
+    {
+      "logistic_regression": 0.039611587723879293,
+      "gradient_boosting": 0.03634389521050663
+    },
+    {
+      "logistic_regression": 0.03068713843040405,
+      "gradient_boosting": 0.02570538288707036
+    },
+    {
+      "logistic_regression": 0.027925009210102214,
+      "gradient_boosting": 0.022583312133049094
+    },
+    {
+      "logistic_regression": 0.0339063927778227,
+      "gradient_boosting": 0.02416867774429643
+    },
+    {
+      "logistic_regression": 0.028085128599984244,
+      "gradient_boosting": 0.020670904329734396
+    },
+    {
+      "logistic_regression": 0.037854884038417635,
+      "gradient_boosting": 0.033822138532221824
+    },
+    {
+      "logistic_regression": 0.0314456360935913,
+      "gradient_boosting": 0.027810951438477782
+    },
+    {
+      "logistic_regression": 0.027021782282150242,
+      "gradient_boosting": 0.01775851617286761
+    },
+    {
+      "logistic_regression": 0.03470921275216121,
+      "gradient_boosting": 0.03013997287743686
+    },
+    {
+      "logistic_regression": 0.03368440137800632,
+      "gradient_boosting": 0.02626077622670364
+    },
+    {
+      "logistic_regression": 0.03436070102736777,
+      "gradient_boosting": 0.028398601536798074
+    },
+    {
+      "logistic_regression": 0.03618205064160085,
+      "gradient_boosting": 0.02613391935313014
+    },
+    {
+      "logistic_regression": 0.03338539010279695,
+      "gradient_boosting": 0.024425004385023152
+    },
+    {
+      "logistic_regression": 0.03007794080586368,
+      "gradient_boosting": 0.026647656135803888
+    },
+    {
+      "logistic_regression": 0.03664689294915591,
+      "gradient_boosting": 0.031364241407001225
+    },
+    {
+      "logistic_regression": 0.030424652386119577,
+      "gradient_boosting": 0.024653337286040244
+    },
+    {
+      "logistic_regression": 0.03157541134042441,
+      "gradient_boosting": 0.023266145403729843
+    },
+    {
+      "logistic_regression": 0.029414517357294723,
+      "gradient_boosting": 0.026291636946272456
+    },
+    {
+      "logistic_regression": 0.032758454250905955,
+      "gradient_boosting": 0.030501150511696662
+    },
+    {
+      "logistic_regression": 0.038303810051437015,
+      "gradient_boosting": 0.03068499060318164
+    },
+    {
+      "logistic_regression": 0.0356630261041192,
+      "gradient_boosting": 0.02726045439892799
+    },
+    {
+      "logistic_regression": 0.024710774292726168,
+      "gradient_boosting": 0.022096997394108087
+    },
+    {
+      "logistic_regression": 0.029491776431300076,
+      "gradient_boosting": 0.02331132777508449
+    },
+    {
+      "logistic_regression": 0.03837037157317502,
+      "gradient_boosting": 0.02964605989795477
+    },
+    {
+      "logistic_regression": 0.03148322591669028,
+      "gradient_boosting": 0.02216979400627095
+    },
+    {
+      "logistic_regression": 0.035736515750214304,
+      "gradient_boosting": 0.028185581038966845
+    },
+    {
+      "logistic_regression": 0.033603531328999625,
+      "gradient_boosting": 0.026517127429366072
+    },
+    {
+      "logistic_regression": 0.029240967251596195,
+      "gradient_boosting": 0.02304271827564086
+    },
+    {
+      "logistic_regression": 0.022796529019382894,
+      "gradient_boosting": 0.01680562119086304
+    },
+    {
+      "logistic_regression": 0.035081592698818276,
+      "gradient_boosting": 0.028579908348335903
+    },
+    {
+      "logistic_regression": 0.033624219990325166,
+      "gradient_boosting": 0.02661617075043543
+    },
+    {
+      "logistic_regression": 0.029621769539966092,
+      "gradient_boosting": 0.02456821269990017
+    },
+    {
+      "logistic_regression": 0.03223623864426062,
+      "gradient_boosting": 0.026382395584818363
+    },
+    {
+      "logistic_regression": 0.02762412450712559,
+      "gradient_boosting": 0.022423281341358625
+    },
+    {
+      "logistic_regression": 0.03064731047422875,
+      "gradient_boosting": 0.02673104026125639
+    },
+    {
+      "logistic_regression": 0.02592222176086767,
+      "gradient_boosting": 0.018787317225573585
+    },
+    {
+      "logistic_regression": 0.03486690614076782,
+      "gradient_boosting": 0.02586436274518389
+    },
+    {
+      "logistic_regression": 0.028804542279480927,
+      "gradient_boosting": 0.02688233535752782
+    },
+    {
+      "logistic_regression": 0.03743140717402893,
+      "gradient_boosting": 0.02926702363408329
+    },
+    {
+      "logistic_regression": 0.03478553742936119,
+      "gradient_boosting": 0.026792761833076995
+    },
+    {
+      "logistic_regression": 0.030520153882732992,
+      "gradient_boosting": 0.023871844443131174
+    },
+    {
+      "logistic_regression": 0.04009389738176572,
+      "gradient_boosting": 0.03107255687428989
+    },
+    {
+      "logistic_regression": 0.02858524416093411,
+      "gradient_boosting": 0.023618764359778832
+    },
+    {
+      "logistic_regression": 0.0293468885736049,
+      "gradient_boosting": 0.023011773276728542
+    },
+    {
+      "logistic_regression": 0.02989824326899848,
+      "gradient_boosting": 0.02392164934645913
+    },
+    {
+      "logistic_regression": 0.0381363840881469,
+      "gradient_boosting": 0.030129006642852674
+    },
+    {
+      "logistic_regression": 0.03925105654732519,
+      "gradient_boosting": 0.032317592192185995
+    },
+    {
+      "logistic_regression": 0.03345151343470165,
+      "gradient_boosting": 0.025843259046614886
+    },
+    {
+      "logistic_regression": 0.041837136695912935,
+      "gradient_boosting": 0.030480341334218286
+    },
+    {
+      "logistic_regression": 0.030224932454165798,
+      "gradient_boosting": 0.02344740244209531
+    },
+    {
+      "logistic_regression": 0.035521994950768354,
+      "gradient_boosting": 0.030084926219388186
+    },
+    {
+      "logistic_regression": 0.044531476964508876,
+      "gradient_boosting": 0.03780744499305577
+    },
+    {
+      "logistic_regression": 0.03199780921697948,
+      "gradient_boosting": 0.02230632978214553
+    },
+    {
+      "logistic_regression": 0.03497141109104818,
+      "gradient_boosting": 0.02463363042265887
+    },
+    {
+      "logistic_regression": 0.031280157508935647,
+      "gradient_boosting": 0.0213142493515599
+    },
+    {
+      "logistic_regression": 0.03078490481006979,
+      "gradient_boosting": 0.026027573456937292
+    },
+    {
+      "logistic_regression": 0.028156038120348614,
+      "gradient_boosting": 0.020119360931018182
+    },
+    {
+      "logistic_regression": 0.03473511920690242,
+      "gradient_boosting": 0.028399514646614277
+    },
+    {
+      "logistic_regression": 0.031195342009016525,
+      "gradient_boosting": 0.026382572412150807
+    },
+    {
+      "logistic_regression": 0.029743421334415765,
+      "gradient_boosting": 0.024743420246057357
+    },
+    {
+      "logistic_regression": 0.037255992573684615,
+      "gradient_boosting": 0.032791865387016284
+    },
+    {
+      "logistic_regression": 0.032496741239801064,
+      "gradient_boosting": 0.028311956953517292
+    },
+    {
+      "logistic_regression": 0.02959969926287842,
+      "gradient_boosting": 0.024238417371475474
+    },
+    {
+      "logistic_regression": 0.03265999017424348,
+      "gradient_boosting": 0.023843747986428854
+    },
+    {
+      "logistic_regression": 0.031164245442435456,
+      "gradient_boosting": 0.02542578066880552
+    },
+    {
+      "logistic_regression": 0.02562294559641065,
+      "gradient_boosting": 0.021112639752043916
+    },
+    {
+      "logistic_regression": 0.0340240087840703,
+      "gradient_boosting": 0.02445381446412942
+    },
+    {
+      "logistic_regression": 0.03237481551287724,
+      "gradient_boosting": 0.029196587775782934
+    },
+    {
+      "logistic_regression": 0.042596048438877654,
+      "gradient_boosting": 0.03284615133978719
+    },
+    {
+      "logistic_regression": 0.03233778838851087,
+      "gradient_boosting": 0.025025898940905567
+    },
+    {
+      "logistic_regression": 0.03319460454672507,
+      "gradient_boosting": 0.026487601843341646
+    },
+    {
+      "logistic_regression": 0.0382931865763767,
+      "gradient_boosting": 0.030290194200444875
+    },
+    {
+      "logistic_regression": 0.029960037929666394,
+      "gradient_boosting": 0.024294063481124506
+    },
+    {
+      "logistic_regression": 0.03340108043662138,
+      "gradient_boosting": 0.028001580005174165
+    },
+    {
+      "logistic_regression": 0.03886060171363748,
+      "gradient_boosting": 0.03255051164627343
+    },
+    {
+      "logistic_regression": 0.029270456077289175,
+      "gradient_boosting": 0.023921077489203135
+    },
+    {
+      "logistic_regression": 0.041332287561239855,
+      "gradient_boosting": 0.03595657293232157
+    },
+    {
+      "logistic_regression": 0.022618909878032722,
+      "gradient_boosting": 0.01871508429364266
+    },
+    {
+      "logistic_regression": 0.03676923125091136,
+      "gradient_boosting": 0.030094994856910917
+    },
+    {
+      "logistic_regression": 0.03653491930319375,
+      "gradient_boosting": 0.028269266902072765
+    },
+    {
+      "logistic_regression": 0.03097846903799739,
+      "gradient_boosting": 0.022789381008565757
+    },
+    {
+      "logistic_regression": 0.03705974086794861,
+      "gradient_boosting": 0.03291354786162881
+    },
+    {
+      "logistic_regression": 0.03067049867098337,
+      "gradient_boosting": 0.022441825723580888
+    },
+    {
+      "logistic_regression": 0.028954017993586212,
+      "gradient_boosting": 0.021874557331348465
+    },
+    {
+      "logistic_regression": 0.029274741025243523,
+      "gradient_boosting": 0.023856966447437955
+    },
+    {
+      "logistic_regression": 0.03307567173276116,
+      "gradient_boosting": 0.02977415029904118
+    },
+    {
+      "logistic_regression": 0.03524939722080622,
+      "gradient_boosting": 0.027070523996030382
+    },
+    {
+      "logistic_regression": 0.033931620845927934,
+      "gradient_boosting": 0.02486436226991806
+    },
+    {
+      "logistic_regression": 0.024251752763515322,
+      "gradient_boosting": 0.020856240855781416
+    },
+    {
+      "logistic_regression": 0.027629866463063535,
+      "gradient_boosting": 0.022067199364086076
+    },
+    {
+      "logistic_regression": 0.03364166695274662,
+      "gradient_boosting": 0.02498515670899204
+    },
+    {
+      "logistic_regression": 0.027250666719900618,
+      "gradient_boosting": 0.022637627506964964
+    },
+    {
+      "logistic_regression": 0.03362333930880268,
+      "gradient_boosting": 0.025674449278449085
+    },
+    {
+      "logistic_regression": 0.030840158509053084,
+      "gradient_boosting": 0.027823636453218503
+    },
+    {
+      "logistic_regression": 0.04008977432254168,
+      "gradient_boosting": 0.03331540008137113
+    },
+    {
+      "logistic_regression": 0.04055945625486668,
+      "gradient_boosting": 0.03547955766613908
+    },
+    {
+      "logistic_regression": 0.029068739106700825,
+      "gradient_boosting": 0.025615279887199693
+    },
+    {
+      "logistic_regression": 0.03156393466873797,
+      "gradient_boosting": 0.023689391401520377
+    },
+    {
+      "logistic_regression": 0.032802960358084055,
+      "gradient_boosting": 0.027259000577271264
+    },
+    {
+      "logistic_regression": 0.04617233729838088,
+      "gradient_boosting": 0.04103701664986814
+    },
+    {
+      "logistic_regression": 0.030765580839038353,
+      "gradient_boosting": 0.022483247731353906
+    },
+    {
+      "logistic_regression": 0.033966324359459454,
+      "gradient_boosting": 0.025807242025067678
+    },
+    {
+      "logistic_regression": 0.03596206614919073,
+      "gradient_boosting": 0.02665260935902003
+    },
+    {
+      "logistic_regression": 0.03249415958134472,
+      "gradient_boosting": 0.027878601106792078
+    },
+    {
+      "logistic_regression": 0.034542033554334384,
+      "gradient_boosting": 0.031282510068561864
+    },
+    {
+      "logistic_regression": 0.03214924828975385,
+      "gradient_boosting": 0.02515356538463609
+    },
+    {
+      "logistic_regression": 0.02934956300879099,
+      "gradient_boosting": 0.023938829745659862
+    },
+    {
+      "logistic_regression": 0.040180228552460395,
+      "gradient_boosting": 0.03395183336000729
+    },
+    {
+      "logistic_regression": 0.036924049206965126,
+      "gradient_boosting": 0.03344686299069366
+    },
+    {
+      "logistic_regression": 0.028160302716555563,
+      "gradient_boosting": 0.022847264832738245
+    },
+    {
+      "logistic_regression": 0.03687782723348554,
+      "gradient_boosting": 0.030753639199818994
+    },
+    {
+      "logistic_regression": 0.039199995439369695,
+      "gradient_boosting": 0.03437888477323259
+    },
+    {
+      "logistic_regression": 0.03008975908156808,
+      "gradient_boosting": 0.0251787560410921
+    },
+    {
+      "logistic_regression": 0.02768325125923754,
+      "gradient_boosting": 0.021385054821213445
+    },
+    {
+      "logistic_regression": 0.0310303224176961,
+      "gradient_boosting": 0.021924160663195802
+    },
+    {
+      "logistic_regression": 0.03335525299759001,
+      "gradient_boosting": 0.02550397220740408
+    },
+    {
+      "logistic_regression": 0.026611502326406744,
+      "gradient_boosting": 0.022297668201487708
+    },
+    {
+      "logistic_regression": 0.029784485192845267,
+      "gradient_boosting": 0.02212085577888645
+    },
+    {
+      "logistic_regression": 0.0333953733069946,
+      "gradient_boosting": 0.026469895771439322
+    },
+    {
+      "logistic_regression": 0.03037846004734901,
+      "gradient_boosting": 0.024999452436125447
+    },
+    {
+      "logistic_regression": 0.03804578093597899,
+      "gradient_boosting": 0.03048076374166986
+    },
+    {
+      "logistic_regression": 0.03575145713106398,
+      "gradient_boosting": 0.033860088341421624
+    },
+    {
+      "logistic_regression": 0.026881294052309657,
+      "gradient_boosting": 0.021774058069974345
+    },
+    {
+      "logistic_regression": 0.034373151630897936,
+      "gradient_boosting": 0.030149285890508692
+    },
+    {
+      "logistic_regression": 0.029436857629085322,
+      "gradient_boosting": 0.022627190641513306
+    },
+    {
+      "logistic_regression": 0.027677933093665286,
+      "gradient_boosting": 0.020727135045701117
+    },
+    {
+      "logistic_regression": 0.035896515265813944,
+      "gradient_boosting": 0.028475951329245408
+    },
+    {
+      "logistic_regression": 0.030111697287102834,
+      "gradient_boosting": 0.02331114581492455
+    },
+    {
+      "logistic_regression": 0.034543440650675494,
+      "gradient_boosting": 0.02527137248860456
+    },
+    {
+      "logistic_regression": 0.030782163278452734,
+      "gradient_boosting": 0.019830968284075268
+    },
+    {
+      "logistic_regression": 0.02506090870547817,
+      "gradient_boosting": 0.021738985767870256
+    },
+    {
+      "logistic_regression": 0.027341130259990964,
+      "gradient_boosting": 0.019414022648868157
+    },
+    {
+      "logistic_regression": 0.028069332641845635,
+      "gradient_boosting": 0.02094444161171216
+    },
+    {
+      "logistic_regression": 0.035023234665296554,
+      "gradient_boosting": 0.029019312911669815
+    },
+    {
+      "logistic_regression": 0.03513964924707613,
+      "gradient_boosting": 0.026827807393299707
+    },
+    {
+      "logistic_regression": 0.030862631653063022,
+      "gradient_boosting": 0.024687523141653567
+    },
+    {
+      "logistic_regression": 0.02673058159032682,
+      "gradient_boosting": 0.022791660557910265
+    },
+    {
+      "logistic_regression": 0.034419468696987754,
+      "gradient_boosting": 0.029349630723963238
+    },
+    {
+      "logistic_regression": 0.028367599407331467,
+      "gradient_boosting": 0.020751649337027556
+    },
+    {
+      "logistic_regression": 0.0316196951110872,
+      "gradient_boosting": 0.026010883484921088
+    },
+    {
+      "logistic_regression": 0.03345877351291393,
+      "gradient_boosting": 0.026937782786906506
+    },
+    {
+      "logistic_regression": 0.033366610905479765,
+      "gradient_boosting": 0.0279211136504095
+    },
+    {
+      "logistic_regression": 0.03868472300714154,
+      "gradient_boosting": 0.031115178254258358
+    },
+    {
+      "logistic_regression": 0.03711379062521758,
+      "gradient_boosting": 0.03228118211813158
+    },
+    {
+      "logistic_regression": 0.03804106326319079,
+      "gradient_boosting": 0.03148102616381998
+    },
+    {
+      "logistic_regression": 0.02982628607113802,
+      "gradient_boosting": 0.022371889806395817
+    },
+    {
+      "logistic_regression": 0.03550142422471969,
+      "gradient_boosting": 0.028526877331915057
+    },
+    {
+      "logistic_regression": 0.035153118710535836,
+      "gradient_boosting": 0.0312884901720587
+    },
+    {
+      "logistic_regression": 0.03267635037445127,
+      "gradient_boosting": 0.027510747145962133
+    },
+    {
+      "logistic_regression": 0.0424437169698022,
+      "gradient_boosting": 0.03567675951660432
+    },
+    {
+      "logistic_regression": 0.032103683827821805,
+      "gradient_boosting": 0.03188659458318366
+    },
+    {
+      "logistic_regression": 0.0346468025775728,
+      "gradient_boosting": 0.028008406874414415
+    },
+    {
+      "logistic_regression": 0.037280245729931494,
+      "gradient_boosting": 0.02769736752247931
+    },
+    {
+      "logistic_regression": 0.03425970903816056,
+      "gradient_boosting": 0.025467709931604077
+    },
+    {
+      "logistic_regression": 0.02992980600739148,
+      "gradient_boosting": 0.024595257209595545
+    },
+    {
+      "logistic_regression": 0.022813700242954815,
+      "gradient_boosting": 0.017878695443507953
+    },
+    {
+      "logistic_regression": 0.02603154717359224,
+      "gradient_boosting": 0.019070181785719176
+    },
+    {
+      "logistic_regression": 0.028737596002047838,
+      "gradient_boosting": 0.021700095499889938
+    },
+    {
+      "logistic_regression": 0.03366459105400854,
+      "gradient_boosting": 0.027109696898276137
+    },
+    {
+      "logistic_regression": 0.030475926322414026,
+      "gradient_boosting": 0.025287254197219777
+    },
+    {
+      "logistic_regression": 0.03604621587450063,
+      "gradient_boosting": 0.03251841390172616
+    },
+    {
+      "logistic_regression": 0.040213692631707265,
+      "gradient_boosting": 0.03489036545768953
+    },
+    {
+      "logistic_regression": 0.0423812230229178,
+      "gradient_boosting": 0.03271225545390377
+    },
+    {
+      "logistic_regression": 0.03238512482244704,
+      "gradient_boosting": 0.0252131145514376
+    },
+    {
+      "logistic_regression": 0.03953071759337501,
+      "gradient_boosting": 0.03386457622809813
+    },
+    {
+      "logistic_regression": 0.03010982835452436,
+      "gradient_boosting": 0.02242994153629574
+    },
+    {
+      "logistic_regression": 0.030890817188734543,
+      "gradient_boosting": 0.025525989394002857
+    },
+    {
+      "logistic_regression": 0.027840711469395596,
+      "gradient_boosting": 0.022597972526730015
+    },
+    {
+      "logistic_regression": 0.030305294343234812,
+      "gradient_boosting": 0.022091884639530712
+    },
+    {
+      "logistic_regression": 0.034514601722582694,
+      "gradient_boosting": 0.02736968428354769
+    },
+    {
+      "logistic_regression": 0.031543464930347875,
+      "gradient_boosting": 0.02405140199087341
+    },
+    {
+      "logistic_regression": 0.03543167378857559,
+      "gradient_boosting": 0.026766800645124045
+    },
+    {
+      "logistic_regression": 0.03836036953387412,
+      "gradient_boosting": 0.030066253497650353
+    },
+    {
+      "logistic_regression": 0.03237622139570073,
+      "gradient_boosting": 0.025709705941074135
+    },
+    {
+      "logistic_regression": 0.03822888427089921,
+      "gradient_boosting": 0.03202945800844559
+    },
+    {
+      "logistic_regression": 0.029688324542177957,
+      "gradient_boosting": 0.02237807553733051
+    },
+    {
+      "logistic_regression": 0.032615444820547235,
+      "gradient_boosting": 0.02636407318331302
+    },
+    {
+      "logistic_regression": 0.024596193839669378,
+      "gradient_boosting": 0.018274583719350646
+    },
+    {
+      "logistic_regression": 0.029461832278443567,
+      "gradient_boosting": 0.02280477228378941
+    },
+    {
+      "logistic_regression": 0.029404036935956057,
+      "gradient_boosting": 0.02296183072855884
+    },
+    {
+      "logistic_regression": 0.02929425807057595,
+      "gradient_boosting": 0.021456488066426416
+    },
+    {
+      "logistic_regression": 0.03592320172933783,
+      "gradient_boosting": 0.031745425184076304
+    },
+    {
+      "logistic_regression": 0.031603991741155135,
+      "gradient_boosting": 0.02425101432207477
+    },
+    {
+      "logistic_regression": 0.039792296412262895,
+      "gradient_boosting": 0.03448687245514104
+    },
+    {
+      "logistic_regression": 0.03468527603413463,
+      "gradient_boosting": 0.03119898617068828
+    },
+    {
+      "logistic_regression": 0.03411415410173868,
+      "gradient_boosting": 0.024423428644088974
+    },
+    {
+      "logistic_regression": 0.04015832213370163,
+      "gradient_boosting": 0.03509619090613103
+    },
+    {
+      "logistic_regression": 0.0385004684283311,
+      "gradient_boosting": 0.027737979421456616
+    },
+    {
+      "logistic_regression": 0.03932164753848333,
+      "gradient_boosting": 0.030520501623502172
+    },
+    {
+      "logistic_regression": 0.03994776432223657,
+      "gradient_boosting": 0.03142536503014748
+    },
+    {
+      "logistic_regression": 0.036306846013132055,
+      "gradient_boosting": 0.03113339454516506
+    }
+  ],
+  "month_blocks": 16,
+  "robustness": [
+    {
+      "seed": 42,
+      "level": 0,
+      "f1": 0.7630561265372957,
+      "auc": 0.8048540007302738
+    },
+    {
+      "seed": 42,
+      "level": 0.1,
+      "f1": 0.7583934954790776,
+      "auc": 0.801035756839855
+    },
+    {
+      "seed": 42,
+      "level": 0.3,
+      "f1": 0.7506923240786764,
+      "auc": 0.7938607326233437
+    },
+    {
+      "seed": 42,
+      "level": 0.5,
+      "f1": 0.7405442225648012,
+      "auc": 0.7838045546429042
+    },
+    {
+      "seed": 43,
+      "level": 0,
+      "f1": 0.7630561265372957,
+      "auc": 0.8048540007302738
+    },
+    {
+      "seed": 43,
+      "level": 0.1,
+      "f1": 0.7595992152466368,
+      "auc": 0.8012858047621236
+    },
+    {
+      "seed": 43,
+      "level": 0.3,
+      "f1": 0.7506921274934336,
+      "auc": 0.7926225126674791
+    },
+    {
+      "seed": 43,
+      "level": 0.5,
+      "f1": 0.7401286242949018,
+      "auc": 0.7840101461266976
+    },
+    {
+      "seed": 44,
+      "level": 0,
+      "f1": 0.7630561265372957,
+      "auc": 0.8048540007302738
+    },
+    {
+      "seed": 44,
+      "level": 0.1,
+      "f1": 0.7596426694692591,
+      "auc": 0.8003260303861061
+    },
+    {
+      "seed": 44,
+      "level": 0.3,
+      "f1": 0.7508505812305075,
+      "auc": 0.791414696902465
+    },
+    {
+      "seed": 44,
+      "level": 0.5,
+      "f1": 0.7419575141080479,
+      "auc": 0.783793088738491
+    },
+    {
+      "seed": 45,
+      "level": 0,
+      "f1": 0.7630561265372957,
+      "auc": 0.8048540007302738
+    },
+    {
+      "seed": 45,
+      "level": 0.1,
+      "f1": 0.7601920987134995,
+      "auc": 0.8013247302046633
+    },
+    {
+      "seed": 45,
+      "level": 0.3,
+      "f1": 0.7521677327647477,
+      "auc": 0.7934845206642178
+    },
+    {
+      "seed": 45,
+      "level": 0.5,
+      "f1": 0.7405966277561609,
+      "auc": 0.7829676869445354
+    },
+    {
+      "seed": 46,
+      "level": 0,
+      "f1": 0.7630561265372957,
+      "auc": 0.8048540007302738
+    },
+    {
+      "seed": 46,
+      "level": 0.1,
+      "f1": 0.7602372013053089,
+      "auc": 0.8012825408881968
+    },
+    {
+      "seed": 46,
+      "level": 0.3,
+      "f1": 0.7515254718319853,
+      "auc": 0.7948331976708372
+    },
+    {
+      "seed": 46,
+      "level": 0.5,
+      "f1": 0.7416828339440972,
+      "auc": 0.7857646119140544
+    }
+  ],
+  "learning": [
+    {
+      "fraction": 0.15,
+      "seed": 42,
+      "rows": 16955,
+      "auc": 0.7990277850037104
+    },
+    {
+      "fraction": 0.15,
+      "seed": 43,
+      "rows": 16955,
+      "auc": 0.8024736344736919
+    },
+    {
+      "fraction": 0.15,
+      "seed": 44,
+      "rows": 16955,
+      "auc": 0.8004577666300654
+    },
+    {
+      "fraction": 0.15,
+      "seed": 45,
+      "rows": 16955,
+      "auc": 0.7977935044495011
+    },
+    {
+      "fraction": 0.15,
+      "seed": 46,
+      "rows": 16955,
+      "auc": 0.7968932445289043
+    },
+    {
+      "fraction": 0.35,
+      "seed": 42,
+      "rows": 39563,
+      "auc": 0.8097675592442801
+    },
+    {
+      "fraction": 0.35,
+      "seed": 43,
+      "rows": 39563,
+      "auc": 0.812261806641347
+    },
+    {
+      "fraction": 0.35,
+      "seed": 44,
+      "rows": 39563,
+      "auc": 0.8121878891544989
+    },
+    {
+      "fraction": 0.35,
+      "seed": 45,
+      "rows": 39563,
+      "auc": 0.8099475001772255
+    },
+    {
+      "fraction": 0.35,
+      "seed": 46,
+      "rows": 39563,
+      "auc": 0.8114989687453318
+    },
+    {
+      "fraction": 0.6,
+      "seed": 42,
+      "rows": 67822,
+      "auc": 0.8182710062422929
+    },
+    {
+      "fraction": 0.6,
+      "seed": 43,
+      "rows": 67822,
+      "auc": 0.8162164758564098
+    },
+    {
+      "fraction": 0.6,
+      "seed": 44,
+      "rows": 67822,
+      "auc": 0.8181061104615377
+    },
+    {
+      "fraction": 0.6,
+      "seed": 45,
+      "rows": 67822,
+      "auc": 0.8163160416006825
+    },
+    {
+      "fraction": 0.6,
+      "seed": 46,
+      "rows": 67822,
+      "auc": 0.8155418019437304
+    },
+    {
+      "fraction": 1.0,
+      "seed": 42,
+      "rows": 113038,
+      "auc": 0.8210115742705687
+    },
+    {
+      "fraction": 1.0,
+      "seed": 43,
+      "rows": 113038,
+      "auc": 0.8210115742705687
+    },
+    {
+      "fraction": 1.0,
+      "seed": 44,
+      "rows": 113038,
+      "auc": 0.8210115742705687
+    },
+    {
+      "fraction": 1.0,
+      "seed": 45,
+      "rows": 113038,
+      "auc": 0.8210115742705687
+    },
+    {
+      "fraction": 1.0,
+      "seed": 46,
+      "rows": 113038,
+      "auc": 0.8210115742705687
+    }
+  ],
+  "warm_ms": [
+    10.550677000082942,
+    14.503008999781741,
+    13.67508099974657,
+    12.568990000090707,
+    9.756412000115233,
+    9.852437999597896,
+    12.151290000019799,
+    17.312582999693404,
+    11.784920000081911,
+    10.96844699986832,
+    10.386907999873074,
+    19.45262300023387,
+    10.037089999968885,
+    11.930602000120416,
+    16.447922000224935,
+    11.077813000156311,
+    10.958389999814244,
+    10.940162999759195,
+    17.62699300024906,
+    10.226489999695332,
+    10.421547000078135,
+    11.417644000175642,
+    9.609823000118922,
+    16.07589500008544,
+    11.455496000053245,
+    10.43090499979371,
+    9.398004000104265,
+    16.793897999832552,
+    11.278316999778326,
+    11.835971999971662,
+    9.382708999964962,
+    11.811110000053304,
+    9.62644299988824,
+    9.465538000313245,
+    8.806198999991466,
+    9.6438330001547,
+    11.747766999633313,
+    9.798802999739564,
+    9.378169999763486,
+    10.336694000216085,
+    11.399834999792802,
+    9.862634999990405,
+    11.010210000222287,
+    10.27006899994376,
+    18.32299600027909,
+    10.15867799969783,
+    13.932573000147386,
+    16.4427530003195,
+    11.057628999878943,
+    11.383772999579378
+  ],
+  "split": {
+    "validation_start": "2015-09-16T00:00:00+00:00",
+    "test_start": "2016-09-13T00:00:00+00:00",
+    "gap_policy": "Training/validation campaign deadlines must precede the next split's launch boundary",
+    "purged_boundary_rows": 4482
+  },
+  "split_verified": true,
+  "versions": {
+    "logistic_regression": "0xaa9b25b6d837f3d36fc5a2f4b1cc70e108c6c7278525bc37145910c3b3da3d96",
+    "gradient_boosting": "0x6be68ec9c013f86e69f534d76d50a6234a9dcc203cebf4002b8721c407fe6691"
+  },
+  "limitations": [
+    "Fixed historical test, retrospective text, month-block resampling does not establish transfer.",
+    "At level zero deterministic repeated results are identical."
+  ]
+}

@@ -219,3 +219,27 @@ npm run lab3:browser
 ```
 
 Браузерна перевірка використовує Chromium (`CHROMIUM_BIN`, типово `/usr/bin/chromium`). Тестовий EIP-1193 провайдер працює із транзакціями локального Hardhat. Скриншоти та список хешів зберігаються в `reports/lab3/browser/`. Ці матеріали згенеровані, а код і документація потрібні для відтворення.
+
+## ЛР 4 — експерименти та аналіз
+
+Сирі вимірювання та хеші транзакцій доступні в `benchmarks/lab4/`. Для нового запуску підготуйте дані й моделі за інструкцією ЛР 3, запустіть `npm run dev`, а в іншому терміналі виконайте:
+
+```bash
+npm run demo
+npm run lab4:bench
+npm run lab4:ml
+DEPLOYMENT_FILE=data/local/deployment.json npm run lab4:availability
+npm run lab4:charts
+```
+
+Для іншого локального порту задайте `APP_URL`. Підставте шлях до файлу розгортання, який використовує ваш сервер, у `DEPLOYMENT_FILE`. Спрощений SQLite-стенд комітить кожну операцію через локальний HTTP. Hardhat виконує ті самі операції зі справжніми тестовими транзакціями. Обидва отримують однаковий прогноз.
+
+Для побудови графіків зі збережених результатів:
+
+```bash
+mkdir -p reports/lab4
+cp benchmarks/lab4/*.json reports/lab4/
+npm run lab4:charts
+```
+
+Вимірювання Sepolia спираються на наявне розгортання ЛР 2. `npm run lab4:sepolia:history` читає історичні квитанції через Etherscan. `node --env-file=.env.sepolia scripts/lab4/sepolia-latency.mjs` створює п’ять порожніх чернеток і потребує навчального гаманця з тестовим ETH для газу. Нові вихідні файли зберігаються в `reports/lab4/`.

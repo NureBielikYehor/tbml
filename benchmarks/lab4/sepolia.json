@@ -1,0 +1,151 @@
+{
+  "at": "2026-11-30T11:37:53.630Z",
+  "chainId": 11155111,
+  "samples": [
+    {
+      "operation": "CampaignFactory.createCampaign",
+      "hash": "0x6223e668c786b185ce47f7a12fbfcda04c1f8962841b25022c4dca8376d2bc8b",
+      "block": 12113551,
+      "timestamp": 1794422328,
+      "nextTimestamp": 1794422340,
+      "firstToSecondConfirmationSeconds": 12,
+      "gas": 10732879
+    },
+    {
+      "operation": "PredictionRegistry.publishPrediction",
+      "hash": "0xefbf2191451472949738366e05fbb48fe4e76c832eba8d2881887e884bc97136",
+      "block": 12113557,
+      "timestamp": 1794422400,
+      "nextTimestamp": 1794422412,
+      "firstToSecondConfirmationSeconds": 12,
+      "gas": 57712
+    },
+    {
+      "operation": "Campaign.startFunding",
+      "hash": "0x99724163f3def1f7798a2e4e1312a0eec5c821732c7e8de19ff9cc4c8c1f4908",
+      "block": 12113558,
+      "timestamp": 1794422412,
+      "nextTimestamp": 1794422424,
+      "firstToSecondConfirmationSeconds": 12,
+      "gas": 146146
+    },
+    {
+      "operation": "Campaign.contribute.A",
+      "hash": "0x70e44d01c11ac8bc7239076e59e578a1748f85050923eea63f2b33b50f06fdd0",
+      "block": 12113559,
+      "timestamp": 1794422424,
+      "nextTimestamp": 1794422436,
+      "firstToSecondConfirmationSeconds": 12,
+      "gas": 251773
+    },
+    {
+      "operation": "Campaign.contribute.B",
+      "hash": "0x9ada4119ec3e81db0b96c0b4b262cc763d28a6bb6d4c690584d76326fd726cf3",
+      "block": 12113560,
+      "timestamp": 1794422436,
+      "nextTimestamp": 1794422448,
+      "firstToSecondConfirmationSeconds": 12,
+      "gas": 275479
+    },
+    {
+      "operation": "Campaign.submitReport.1",
+      "hash": "0xef7490372cf4f43980ffa4b000cbfaff3f4897732aac5cff7f9aa5dc24bc7e2b",
+      "block": 12113561,
+      "timestamp": 1794422448,
+      "nextTimestamp": 1794422460,
+      "firstToSecondConfirmationSeconds": 12,
+      "gas": 165371
+    },
+    {
+      "operation": "Campaign.vote.1.A",
+      "hash": "0x669e7642dfdfc61e595c0f004ab7a1f915e2c4f189d6fb00b34f0f16f0faf4c3",
+      "block": 12113562,
+      "timestamp": 1794422460,
+      "nextTimestamp": 1794422472,
+      "firstToSecondConfirmationSeconds": 12,
+      "gas": 255217
+    },
+    {
+      "operation": "Campaign.vote.1.B",
+      "hash": "0xb51682efc5b0a7a73302df6398e1640e9d919b29eb0e93f2697b8f4d5cffb869",
+      "block": 12113563,
+      "timestamp": 1794422472,
+      "nextTimestamp": 1794422484,
+      "firstToSecondConfirmationSeconds": 12,
+      "gas": 157297
+    },
+    {
+      "operation": "Campaign.finalizeMilestone.1",
+      "hash": "0xbe2323b87820f930bd2312831a8215ad1e505efee8e2ca07e5de97fc30289e52",
+      "block": 12113574,
+      "timestamp": 1794422604,
+      "nextTimestamp": 1794422616,
+      "firstToSecondConfirmationSeconds": 12,
+      "gas": 397877
+    },
+    {
+      "operation": "Campaign.withdrawPayout",
+      "hash": "0x5d66e1ce001fa1553bdf58742ff38924c2cbdadee44d3a2176817494ccdf8024",
+      "block": 12113575,
+      "timestamp": 1794422616,
+      "nextTimestamp": 1794422628,
+      "firstToSecondConfirmationSeconds": 12,
+      "gas": 45612
+    },
+    {
+      "operation": "Campaign.submitReport.2",
+      "hash": "0x99e34e3765ac783ff7f96bd0cfba15b726c1feb71c7a4b1cedb303c508f209b1",
+      "block": 12113578,
+      "timestamp": 1794422652,
+      "nextTimestamp": 1794422664,
+      "firstToSecondConfirmationSeconds": 12,
+      "gas": 165371
+    },
+    {
+      "operation": "Campaign.vote.2.A",
+      "hash": "0x90380068ea567c957dcec83abbd72e94cc7800c76735b0a9de4115cdd7b72fa0",
+      "block": 12113581,
+      "timestamp": 1794422688,
+      "nextTimestamp": 1794422700,
+      "firstToSecondConfirmationSeconds": 12,
+      "gas": 157291
+    },
+    {
+      "operation": "Campaign.vote.2.B",
+      "hash": "0xd98f8283d350ce5721ec3818388a5d8d24bf1d69e7a4f5abf4e18492ddd686ec",
+      "block": 12113582,
+      "timestamp": 1794422700,
+      "nextTimestamp": 1794422712,
+      "firstToSecondConfirmationSeconds": 12,
+      "gas": 59371
+    },
+    {
+      "operation": "Campaign.finalizeMilestone.2",
+      "hash": "0xde24081346f87d36df46dbeb0d756e351fdfc9670036a1057998dacc75d25f66",
+      "block": 12113589,
+      "timestamp": 1794422784,
+      "nextTimestamp": 1794422796,
+      "firstToSecondConfirmationSeconds": 12,
+      "gas": 279917
+    },
+    {
+      "operation": "Campaign.claimRefund.A",
+      "hash": "0x9900d6bbf35e9c0ef47f01bb7736d1698a5962188306c2ca25e865441a427a72",
+      "block": 12113591,
+      "timestamp": 1794422808,
+      "nextTimestamp": 1794422820,
+      "firstToSecondConfirmationSeconds": 12,
+      "gas": 277569
+    },
+    {
+      "operation": "Campaign.claimRefund.B",
+      "hash": "0x17634e51529d278881684fba86ff87ce9ae9c0ff595a85917ee530d9796b2aba",
+      "block": 12113592,
+      "timestamp": 1794422820,
+      "nextTimestamp": 1794422832,
+      "firstToSecondConfirmationSeconds": 12,
+      "gas": 165936
+    }
+  ],
+  "scope": "Historical on-chain duration from inclusion to the following block. No submission-time measurements or transaction broadcasts."
+}

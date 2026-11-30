@@ -36,7 +36,12 @@
     "lab2:fund:sepolia": "node --env-file=.env.sepolia scripts/lab2-fund.mjs",
     "lab2:audit:sepolia": "node --env-file=.env.sepolia scripts/lab2-audit-sepolia.mjs",
     "lab3:ml": "OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 .venv/bin/python -m ml.train && OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 .venv/bin/python -m ml.lab3",
-    "lab3:browser": "node scripts/lab3-browser.mjs"
+    "lab3:browser": "node scripts/lab3-browser.mjs",
+    "lab4:bench": "node scripts/lab4/bench.mjs",
+    "lab4:ml": "OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 .venv/bin/python -m ml.lab4",
+    "lab4:availability": "node scripts/lab4/availability.mjs",
+    "lab4:charts": ".venv/bin/python scripts/lab4/charts.py",
+    "lab4:sepolia:history": "node --env-file=.env.sepolia scripts/lab4/sepolia.mjs"
   },
   "dependencies": {
     "@openzeppelin/contracts": "5.6.1",
