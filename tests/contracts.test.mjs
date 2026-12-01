@@ -4,6 +4,7 @@ import fs from "node:fs";
 import hre from "hardhat";
 import solc from "solc";
 import { BrowserProvider, Contract, ContractFactory, id, parseEther, ZeroAddress } from "ethers";
+import { validateDeployment } from "../server/chain.mjs";
 
 let connection, provider, signers;
 const artifacts = Object.fromEntries(["PredictionRegistry", "CampaignFactory", "Campaign"].map(name =>
@@ -61,6 +62,37 @@ async function reportAndApprove(f) {
   await advance(61);
   await (await f.campaign.connect(signers[6]).finalizeMilestone()).wait();
 }
+
+test("startup rejects a deployment from another chain instance or mismatched contract pair", async () => {
+  const first = await fixture(), second = await fixture();
+  await validateDeployment(provider, { factory: first.factory.target, registry: first.registry.target });
+  await assert.rejects(validateDeployment(provider, { factory: first.factory.target, registry: second.registry.target }), /stale or incompatible/);
+  await assert.rejects(validateDeployment(provider, { factory: ZeroAddress, registry: first.registry.target }), /stale or incompatible/);
+  await assert.rejects(validateDeployment(provider, { factory: first.factory.target, registry: first.registry.target,
+    codeHashes: { factory: id("old bytecode"), registry: id("old bytecode") } }), /stale or incompatible/);
+});
+
+test("split contributions accumulate into one vote; 4 of 10 alone lacks quorum, both voters can approve a 4 ETH tranche", async () => {
+  for (const bothVote of [false, true]) {
+    const f = await fixture();
+    await predict(f);
+    await (await f.campaign.startFunding()).wait();
+    for (const value of ["3", "1"]) await (await f.campaign.connect(signers[2]).contribute({ value: parseEther(value) })).wait();
+    await (await f.campaign.connect(signers[3]).contribute({ value: parseEther("6") })).wait();
+    assert.equal(await f.campaign.contributions(await signers[2].getAddress()), parseEther("4"));
+    await (await f.campaign.submitReport(id("report"))).wait();
+    await (await f.campaign.connect(signers[2]).vote(true)).wait();
+    if (bothVote) await (await f.campaign.connect(signers[3]).vote(true)).wait();
+    await advance(61);
+    await (await f.campaign.finalizeMilestone()).wait();
+    assert.equal(await f.campaign.state(), bothVote ? 2n : 5n);
+    assert.equal(await f.campaign.authorCredit(), parseEther(bothVote ? "4" : "0"));
+    if (!bothVote) {
+      assert.equal(await f.campaign.refundable(await signers[2].getAddress()), parseEther("4"));
+      assert.equal(await f.campaign.refundable(await signers[3].getAddress()), parseEther("6"));
+    }
+  }
+});
 
 test("mandatory scenario: prediction, 10 ETH, first 4 ETH, reject second, refund 3.6/2.4 ETH", async () => {
   const f = await fixture();

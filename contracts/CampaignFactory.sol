@@ -7,9 +7,7 @@ import {PredictionRegistry} from "./PredictionRegistry.sol";
 contract CampaignFactory {
     error InvalidInput();
     error SystemPaused();
-    /// @notice Registry used for predictions and the global emergency pause.
     PredictionRegistry public immutable registry;
-    /// @notice Factory campaign index or registry allowlist, depending on this contract.
     address[] public campaigns;
     event CampaignCreated(address indexed campaign, address indexed author, bytes32 metadataHash);
 

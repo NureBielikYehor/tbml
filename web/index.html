@@ -8,7 +8,7 @@
 <body>
   <header class="topbar"><a class="brand" href="/">StepFund<span>Fund ideas. Release by milestone.</span></a>
     <nav><a href="#campaigns">Кампанії</a><a href="#how">Як це працює</a></nav>
-    <div class="account"><span class="network" id="network">Підключення…</span><button id="connect-wallet" class="quiet" disabled type="button">Підключити гаманець</button><select id="account" aria-label="Навчальний акаунт"></select></div>
+    <div class="account"><span class="network" id="network">Підключення…</span><button id="connect-wallet" class="quiet" disabled type="button">Підключити гаманець</button><select id="account" aria-label="Обліковий запис"></select></div>
   </header>
   <main>
     <section class="hero"><div><p class="eyebrow">ІДЕЇ З ПРОЗОРИМИ ПРАВИЛАМИ</p>
@@ -30,25 +30,28 @@
       <p id="view-context" class="hint" hidden></p>
       <div class="filters" id="filters"><button class="active" data-filter="all">Усі</button><button data-filter="1">Збір коштів</button><button data-filter="active">Виконання</button><button data-filter="5">Повернення</button><button data-filter="4">Завершені</button></div>
       <div id="campaign-list" class="grid"><p class="empty">Завантаження кампаній…</p></div>
+      <button id="load-more" class="quiet" hidden>Показати попередні кампанії</button>
     </section>
     <section id="feedback" aria-label="Активність">
       <h2>Активність</h2><p id="transaction" role="status">Транзакцій у цій вкладці ще немає.</p>
       <ul id="notifications" aria-live="polite"></ul>
     </section>
     <section id="how" class="explanation"><h2>Рішення залишається за вкладниками.</h2><p>Оцінка моделі описує шанси зібрати цільову суму. Вона не підтверджує виконання обіцянок автора. Кожен етап має окремий звіт і голосування; невиплачені кошти можна повернути після відхилення етапу або пропуску строку звіту.</p></section>
-    <footer><span>StepFund · Бєлік Єгор та Глоба Максим · ПЗПІ-23-6</span><span>Навчальна локальна мережа · тестовий ETH</span></footer>
+    <footer><span>StepFund · Фінансування ідей за етапами</span><span>Local · ETH цієї мережі не має реальної вартості</span></footer>
   </main>
   <dialog id="create-dialog"><div class="dialog-head"><h2>Нова кампанія</h2><button class="close" data-close="create-dialog" aria-label="Закрити">×</button></div>
     <form id="create-form"><label>Назва<input name="title" required minlength="3" maxlength="120" placeholder="Наприклад, майстерня друкованих артбуків"></label>
       <label>Опис<textarea name="description" required minlength="30" maxlength="20000" rows="5" placeholder="Що ви створюєте, для кого і як використаєте кошти?"></textarea></label>
       <p class="hint">Модель навчена переважно на англомовних коротких описах Kickstarter. Для оцінки використовуйте англомовний опис.</p>
-      <div class="form-row"><label>Ціль збору, тестовий ETH<input name="goalEth" type="number" min="0.000001" step="any" value="0.01" required></label><label>Тривалість, днів<input name="durationDays" type="number" min="1" max="90" value="30" required></label></div>
-      <div class="form-row"><label>Бюджет проєкту для ML<input name="budgetGoal" type="number" min="1" max="1000000000000" value="10000" required></label><label>Валюта бюджету<select name="currency" id="currency"><option>USD</option></select></label></div>
-      <p class="hint">Історична модель працює з бюджетами Kickstarter у фіатних валютах. Бюджет для ML задається окремо від тестового ETH; автоматичного курсу обміну немає.</p>
+      <div class="form-row"><label>Ціль збору, ETH<input name="goalEth" type="number" min="0.000001" step="any" value="0.01" required></label><label>Тривалість, днів<input name="durationDays" type="number" min="1" max="90" value="30" required></label></div>
+      <div class="form-row"><label>Бюджет проєкту<input name="budgetGoal" type="number" min="1" max="1000000000000" value="10000" required></label><label>Валюта бюджету<select name="currency" id="currency"><option>USD</option></select></label></div>
+      <p class="hint">Модель оцінює бюджет у вибраній валюті. Ціль збору в ETH задається окремо; автоматичного обміну валют немає.</p>
       <div class="form-row"><label>Категорія<select name="category" id="category"></select></label><label>Країна<select name="country" id="country"><option>US</option></select></label></div>
       <fieldset><legend>Етапи фінансування</legend><label>Перший етап<input name="firstTitle" value="Прототип та перевірка ідеї" required minlength="2"></label>
         <label>Частка першого траншу, %<input name="firstPercent" type="number" min="1" max="99" step="1" value="40" required></label>
-        <label>Другий етап<input name="secondTitle" value="Виготовлення та передача результату" required minlength="2"></label><p class="hint">Другий транш отримує решту бюджету. На голосування — 1 година, на подання звіту — 7 днів.</p></fieldset>
+        <label>Другий етап<input name="secondTitle" value="Виготовлення та передача результату" required minlength="2"></label>
+        <label>Тривалість голосування, хвилин<input name="votingMinutes" type="number" min="1" max="43200" value="60" required></label>
+        <p class="hint">Другий транш отримує решту бюджету. На подання кожного звіту — 7 днів. Строк голосування фіксується при створенні кампанії.</p></fieldset>
       <button class="primary" type="submit">Зберегти та створити в блокчейні ↗</button>
     </form>
   </dialog>

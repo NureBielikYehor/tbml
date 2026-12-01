@@ -23,17 +23,11 @@ contract PredictionRegistry is Ownable2Step {
         uint64 expiresAt;
     }
 
-    /// @notice Emergency pause state; all campaign mutations are blocked while true.
     bool public paused;
-    /// @notice The trusted factory address.
     address public factory;
-    /// @notice Addresses authorized to publish predictions.
     mapping(address => bool) public oracles;
-    /// @notice Factory campaign index or registry allowlist, depending on this contract.
     mapping(address => bool) public campaigns;
-    /// @notice Model version hashes and enable/manifest metadata.
     mapping(bytes32 => Model) public models;
-    /// @notice Latest committed prediction and audit metadata for each campaign.
     mapping(address => Prediction) public predictions;
 
     error Unauthorized();

@@ -17,46 +17,26 @@ contract Campaign is ReentrancyGuard {
         bytes32 reportHash;
     }
 
-    /// @notice Immutable campaign author.
     address public immutable author;
-    /// @notice The trusted factory address.
     address public immutable factory;
-    /// @notice Registry used for predictions and the global emergency pause.
     PredictionRegistry public immutable registry;
-    /// @notice Hash of canonical campaign metadata stored off chain.
     bytes32 public immutable metadataHash;
-    /// @notice Immutable funding target in wei, bounded by uint128.
     uint256 public immutable goal;
-    /// @notice Last contribution deadline in Unix seconds.
     uint64 public immutable fundingDeadline;
-    /// @notice Voting period length in seconds.
     uint64 public immutable votingDuration;
-    /// @notice Time allowed for each report in seconds.
     uint64 public immutable submissionWindow;
-    /// @notice Current lifecycle state; only defined transitions are permitted.
     State public state;
-    /// @notice Total contributions accepted in wei.
     uint256 public totalContributed;
-    /// @notice Approved tranche total, including author credit not yet withdrawn.
     uint256 public totalReleased;
-    /// @notice Approved but unwithdrawn author credit in wei.
     uint256 public authorCredit;
-    /// @notice Index of the active or next milestone.
     uint256 public currentMilestone;
-    /// @notice Current milestone report deadline in Unix seconds.
     uint64 public submissionDeadline;
-    /// @notice Fixed amount reserved for pro-rata refunds after failure.
     uint256 public refundPool;
-    /// @notice Total refunds already withdrawn in wei.
     uint256 public totalRefunded;
-    /// @notice Remaining original contribution weight for rounding reconciliation.
     uint256 public unclaimedWeight;
-    /// @notice Milestone allocations, deadlines, vote totals, status and report hashes.
     Milestone[] public milestones;
-    /// @notice Original accepted contribution weight per backer.
     mapping(address => uint256) public contributions;
     mapping(address => uint256) private _voteBitmap;
-    /// @notice Whether a backer has already withdrawn its refund.
     mapping(address => bool) public refundClaimed;
 
     error SystemPaused();

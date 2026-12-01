@@ -1,7 +1,7 @@
 import express from "express";
 import fs from "node:fs";
 import { isAddress, Wallet } from "ethers";
-import { artifact, contract, deployment, jsonSafe, provider, requireLocalChain } from "./chain.mjs";
+import { artifact, contract, deployment, jsonSafe, provider, requireLocalChain, validateDeployment } from "./chain.mjs";
 import { campaignMetadata, readContent, saveContent } from "./content.mjs";
 import { PythonWorker } from "./worker.mjs";
 import { confirmSigned, decisions, logOracle, predictionOutbox, readWithRetry, recoverPendingPredictions } from "./oracle.mjs";
@@ -11,7 +11,7 @@ const port = Number(process.env.PORT || 3000);
 const rpc = provider();
 await requireLocalChain(rpc);
 const config = deployment();
-if (await rpc.getCode(config.factory) === "0x") throw new Error("Local chain has reset; run npm run deploy");
+await validateDeployment(rpc, config);
 const factory = contract("CampaignFactory", config.factory, rpc);
 const registry = contract("PredictionRegistry", config.registry, rpc);
 const worker = new PythonWorker();
@@ -76,7 +76,7 @@ app.get("/api/transactions/:hash", async (req, res) => {
 });
 app.get("/api/model", (req, res) => res.status(worker.metadata ? 200 : 503).json(worker.metadata || { error: worker.error || "ML model is loading" }));
 app.get("/api/catalog", (req, res) => {
-  const path = "reports/data/catalog.json";
+  const path = "data/processed/catalog.json";
   res.json(fs.existsSync(path) ? JSON.parse(fs.readFileSync(path)) : { categories: [{ category: "Product Design", main_category: "Design" }], currencies: ["USD"], countries: ["US"] });
 });
 app.get("/api/content/:hash", (req, res) => res.json(readContent(req.params.hash)));
@@ -89,35 +89,55 @@ app.post("/api/reports", (req, res) => {
   const value = { type: "milestone-report", body: req.body.body.trim(), createdAt: new Date().toISOString() };
   res.status(201).json({ hash: saveContent(value), report: value });
 });
-async function campaignAt(address) {
-  if (!isAddress(address) || !await registry.campaigns(address)) throw new Error("Unknown campaign");
+async function campaignAt(address, blockTag = "latest") {
+  if (!isAddress(address) || !await registry.campaigns(address, { blockTag })) throw new Error("Unknown campaign");
   return contract("Campaign", address, rpc);
 }
-async function summary(address) {
-  const campaign = await campaignAt(address);
-  const [state, metadataHash, goal, total, released, author, credit, index, count, deadline, submissionDeadline, pool, prediction] = await Promise.all([
-    campaign.state(), campaign.metadataHash(), campaign.goal(), campaign.totalContributed(), campaign.totalReleased(),
-    campaign.author(), campaign.authorCredit(), campaign.currentMilestone(), campaign.milestoneCount(), campaign.fundingDeadline(),
-    campaign.submissionDeadline(), campaign.refundPool(), registry.predictions(address),
-  ]);
-  let metadata; try { metadata = readContent(metadataHash); } catch { metadata = { title: address, description: "Metadata unavailable" }; }
-  const milestones = await Promise.all(Array.from({ length: Number(count) }, async (_, i) => {
-    const m = await campaign.milestones(i);
-    return { amount: m.amount, reportHash: m.reportHash, voteDeadline: m.voteDeadline,
-      yesWeight: m.yesWeight, noWeight: m.noWeight, status: Number(m.status) };
-  }));
-  return jsonSafe({ address, state: Number(state), metadataHash, metadata, goal, total, released, author, authorCredit: credit,
-    currentMilestone: Number(index), fundingDeadline: deadline, submissionDeadline, refundPool: pool, milestones,
-    prediction: prediction.publishedAt === 0n ? null : { valid: await registry.hasValidPrediction(address), scoreBps: Number(prediction.scoreBps), modelHash: prediction.modelHash,
-      auditHash: prediction.auditHash, publishedAt: prediction.publishedAt, expiresAt: prediction.expiresAt } });
+// Coalesce simultaneous reads of the same confirmed block. Off-chain content is
+// deliberately re-read and verified on every request, never trusted from cache.
+let cachedBlock;
+const snapshots = new Map();
+function blockRead(block, key, read) {
+  if (cachedBlock !== block.hash) { snapshots.clear(); cachedBlock = block.hash; }
+  if (!snapshots.has(key)) {
+    if (snapshots.size >= 256) snapshots.delete(snapshots.keys().next().value);
+    const promise = Promise.resolve().then(read);
+    snapshots.set(key, promise);
+    promise.catch(() => { if (snapshots.get(key) === promise) snapshots.delete(key); });
+  }
+  return snapshots.get(key);
+}
+async function summary(address, block = undefined) {
+  block ??= await rpc.getBlock("latest");
+  const snapshot = await blockRead(block, `campaign:${address.toLowerCase()}`, async () => {
+    const at = { blockTag: block.number };
+    const campaign = await campaignAt(address, block.number);
+    const [state, metadataHash, goal, total, released, refunded, balance, author, credit, index, count, deadline, submissionDeadline, pool, prediction] = await Promise.all([
+      campaign.state(at), campaign.metadataHash(at), campaign.goal(at), campaign.totalContributed(at), campaign.totalReleased(at),
+      campaign.totalRefunded(at), rpc.getBalance(address, block.number), campaign.author(at), campaign.authorCredit(at), campaign.currentMilestone(at), campaign.milestoneCount(at), campaign.fundingDeadline(at),
+      campaign.submissionDeadline(at), campaign.refundPool(at), registry.predictions(address, at),
+    ]);
+    const milestones = await Promise.all(Array.from({ length: Number(count) }, async (_, i) => {
+      const m = await campaign.milestones(i, at);
+      return { amount: m.amount, reportHash: m.reportHash, voteDeadline: m.voteDeadline,
+        yesWeight: m.yesWeight, noWeight: m.noWeight, status: Number(m.status) };
+    }));
+    return jsonSafe({ address, blockNumber: block.number, blockHash: block.hash, state: Number(state), metadataHash, goal, total, released, refunded, balance, author, authorCredit: credit,
+      currentMilestone: Number(index), fundingDeadline: deadline, submissionDeadline, refundPool: pool, milestones,
+      prediction: prediction.publishedAt === 0n ? null : { valid: await registry.hasValidPrediction(address, at), scoreBps: Number(prediction.scoreBps), modelHash: prediction.modelHash,
+        auditHash: prediction.auditHash, publishedAt: prediction.publishedAt, expiresAt: prediction.expiresAt } });
+  });
+  let metadata; try { metadata = readContent(snapshot.metadataHash); } catch { metadata = { title: address, description: "Metadata unavailable" }; }
+  return { ...snapshot, metadata };
 }
 app.get("/api/campaigns", async (req, res) => {
-  const count = Number(await factory.campaignCount());
   const requestedOffset = Number(req.query.offset ?? 0);
   if (!Number.isSafeInteger(requestedOffset) || requestedOffset < 0) throw new Error("Invalid offset");
+  const block = await rpc.getBlock("latest");
+  const count = await blockRead(block, "count", async () => Number(await factory.campaignCount({ blockTag: block.number })));
   const offset = Math.min(count, requestedOffset);
-  const addresses = await Promise.all(Array.from({ length: Math.min(50, count - offset) }, (_, i) => factory.campaigns(count - 1 - offset - i)));
-  res.json({ count, campaigns: await Promise.all(addresses.map(summary)), blockTime: (await rpc.getBlock("latest")).timestamp });
+  const addresses = await blockRead(block, `page:${offset}`, () => Promise.all(Array.from({ length: Math.min(50, count - offset) }, (_, i) => factory.campaigns(count - 1 - offset - i, { blockTag: block.number }))));
+  res.json({ count, campaigns: await Promise.all(addresses.map(address => summary(address, block))), blockTime: block.timestamp });
 });
 app.get("/api/campaigns/:address", async (req, res) => res.json(await summary(req.params.address)));
 app.get("/api/campaigns/:address/decisions", async (req, res) => {
@@ -192,13 +212,8 @@ app.post("/api/campaigns/:address/score", async (req, res) => {
   });
   res.json(result);
 });
-app.post("/api/dev/advance", async (req, res) => {
-  const seconds = Number(req.body.seconds);
-  if (!Number.isInteger(seconds) || seconds < 1 || seconds > 90 * 86400) throw new Error("Invalid time step");
-  await rpc.send("evm_increaseTime", [seconds]); await rpc.send("evm_mine", []);
-  res.json({ blockTime: (await rpc.getBlock("latest")).timestamp });
-});
 app.get("/vendor/ethers.js", (req, res) => res.sendFile("ethers.min.js", { root: "node_modules/ethers/dist" }));
+app.use("/api", (req, res) => res.status(404).json({ error: "API route not found" }));
 app.use(express.static("web"));
 app.use((error, req, res, next) => {
   console.error(error.shortMessage || error.message);

@@ -40,19 +40,14 @@ models/
 # Logs and local databases
 *.log
 *.sqlite3
-/ЛР 1 - Аналіз і проєктування.docx
-/ЛР 2 - Блокчейн-частина.docx
-/ЛР 3 - Машинне навчання та інтеграція.docx
-/ЛР 4 - Експерименти та аналіз результатів.docx
 
 # Temporary document extraction and rendering
 tmp/
 
 # Local documentation, report outputs and course attachments
 /AGENTS.md
-/docs/
 /reports/
-/Теми лабораторних робіт.xlsx
-/scripts/document_contracts.mjs
-/scripts/export_assignment_sources.py
-/scripts/render_diagrams.py
+
+# Generated datasets, metrics and plots
+data/measurements/
+output/

@@ -2,10 +2,16 @@ import { Contract, BrowserProvider, JsonRpcProvider, formatEther, id, parseEther
 
 const $ = selector => document.querySelector(selector);
 const escape = value => String(value ?? "").replace(/[&<>"']/g, char => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]);
-const amount = value => new Intl.NumberFormat("uk-UA", { maximumFractionDigits: 6 }).format(Number(formatEther(value || "0")));
+const amount = value => {
+  const [whole, fraction] = formatEther(value || "0").split(".");
+  const decimal = fraction?.replace(/0+$/, "");
+  return new Intl.NumberFormat("uk-UA").format(BigInt(whole)) + (decimal ? "," + decimal : "");
+};
 const states = ["Чернетка", "Збір коштів", "Виконання", "Голосування", "Завершено", "Повернення"];
 let view = "all";
 let config, campaigns = [], filter = "all", activeAddress, catalog, clock = 0, busy = false;
+let campaignLimit = 50;
+let detailSignature;
 const rpc = new JsonRpcProvider(`${location.origin}/rpc`, undefined, { cacheTimeout: -1 });
 let announcedWallet, wallet, walletAccount, walletAllowed = false;
 window.addEventListener("eip6963:announceProvider", event => {
@@ -104,7 +110,7 @@ async function openAudit(address, prediction, single) {
     const details = audit.explanation
       ? `<p>Базова оцінка для фіксованого прикладу: ${percent(audit.explanation.reference_probability)}.</p>
         <ul>${audit.explanation.features.map(row => `<li>${featureLabels[row.feature]}: ${row.probability_delta >= 0 ? "+" : ""}${(row.probability_delta*100).toFixed(2)} в. п.</li>`).join("")}</ul>`
-      : "<p>Деталізація чинників з’явиться після запуску навчання ЛР 3.</p>";
+      : "<p>Пояснення чинників для цього прогнозу недоступне.</p>";
     target.innerHTML = `<p><b>${positive ? "Прогноз: ціль буде досягнуто" : "Прогноз: ціль не буде досягнуто"}</b></p>
       <p>Оцінка успіху: ${percent(audit.probability)}. Оцінка обраного класу: ${percent(positive ? audit.probability : 1-audit.probability)}. Поріг: ${percent(threshold)}.</p>
       ${details}<p>Хеш пояснення перевірено. Транзакція: ${proofLink(event.transactionHash)}</p>`;
@@ -113,8 +119,12 @@ async function openAudit(address, prediction, single) {
 
 async function api(path, body) {
   const response = await fetch(path, body === undefined ? {} : { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
-  const value = await response.json();
-  if (!response.ok) throw new Error(value.error || "Помилка запиту");
+  let value;
+  try { value = await response.json(); }
+  catch { throw new Error(`Сервіс повернув неочікувану відповідь (${response.status}). Спробуйте оновити сторінку.`); }
+  if (!response.ok) throw new Error(response.status === 503
+    ? "Оцінювання тимчасово недоступне. Спробуйте пізніше."
+    : value.error || "Помилка запиту");
   return value;
 }
 function toast(message) {
@@ -161,7 +171,15 @@ async function transact(contract, name, ...args) {
   }
 }
 async function refresh() {
-  const result = await api("/api/campaigns"); campaigns = result.campaigns; clock = result.blockTime;
+  const result = await api("/api/campaigns");
+  const loaded = [...result.campaigns];
+  while (loaded.length < Math.min(result.count, campaignLimit)) {
+    const page = await api(`/api/campaigns?offset=${loaded.length}`);
+    if (!page.campaigns.length) break;
+    loaded.push(...page.campaigns);
+  }
+  campaigns = loaded; clock = result.blockTime;
+  $("#load-more").hidden = campaigns.length >= result.count;
   renderCards();
   if (activeAddress && $("#detail-dialog").open) await detail(activeAddress);
 }
@@ -185,7 +203,8 @@ function renderCards() {
     `<div class="empty">${campaigns.length ? "У цій категорії ще немає кампаній." : "Тут починається ваша перша кампанія.<br>Створіть її, отримайте прогноз і відкрийте збір."}</div>`;
   document.querySelectorAll("[data-address]").forEach(node => node.addEventListener("click", () => task(() => detail(node.dataset.address))));
 }
-async function detail(address) {
+async function detail(address, open = true) {
+  if (activeAddress?.toLowerCase() !== address.toLowerCase()) $("#detail-transaction").hidden = true;
   activeAddress = address;
   const item = await api(`/api/campaigns/${address}`), c = await campaign(address);
   const own = item.author.toLowerCase() === account().toLowerCase();
@@ -201,28 +220,40 @@ async function detail(address) {
     if (own && prediction?.valid) actions.push(`<button class="primary" data-action="startFunding">Відкрити збір ↗</button>`);
     if (own) actions.push(`<button class="quiet" data-action="cancelDraft">Скасувати чернетку</button>`);
   }
-  if (item.state === 1 && !own && clock < Number(item.fundingDeadline)) actions.push(`<form id="contribution-form"><label>Ваш внесок, тестовий ETH<input name="amount" type="number" min="0.000000001" max="${formatEther(BigInt(item.goal) - BigInt(item.total))}" step="any" value="${formatEther((BigInt(item.goal) - BigInt(item.total)) / 2n)}" required></label><button class="primary" type="submit">Підтримати кампанію ↗</button></form>`);
+  if (item.state === 1 && !own && clock < Number(item.fundingDeadline)) actions.push(`<form id="contribution-form"><label>Ваш внесок, ETH<input name="amount" type="number" min="0.000000000000000001" max="${formatEther(BigInt(item.goal) - BigInt(item.total))}" step="any" value="${formatEther((BigInt(item.goal) - BigInt(item.total) + 1n) / 2n)}" required></label><button class="primary" type="submit">Підтримати кампанію ↗</button></form>`);
   if (item.state === 1 && clock >= Number(item.fundingDeadline)) actions.push(`<button class="quiet" data-action="finalizeFunding">Закрити збір та відкрити повернення</button>`);
   if (item.state === 2 && own && clock < Number(item.submissionDeadline)) actions.push(`<form id="report-form"><label>Звіт за етап<textarea name="body" required minlength="10" rows="4" placeholder="Що виконано? Додайте результати, посилання та пояснення для вкладників."></textarea></label><button class="primary" type="submit">Подати звіт на голосування ↗</button></form>`);
   if (item.state === 2 && clock >= Number(item.submissionDeadline)) actions.push(`<button class="quiet" data-action="expireSubmission">Строк звіту минув — відкрити повернення</button>`);
   if (item.state === 3) {
     if (contribution > 0n && !voted && clock < Number(current.voteDeadline)) actions.push(`<button class="primary" data-vote="true">Схвалити етап</button><button class="danger" data-vote="false">Відхилити етап</button>`);
     if (clock >= Number(current.voteDeadline)) actions.push(`<button class="primary" data-action="finalizeMilestone">Підбити підсумки голосування</button>`);
-    else actions.push(`<button class="quiet" id="advance">Локальне демо: завершити час голосування</button>`);
+    else actions.push(`<p class="hint">Голосування ще триває. Після завершення строку з’явиться кнопка підбиття підсумків.</p>`);
     if (voted) actions.push(`<p class="hint">Ваш голос уже зараховано. Вага: ${amount(contribution.toString())} ETH.</p>`);
   }
   if (own && BigInt(item.authorCredit) > 0n) actions.push(`<button class="primary" data-action="withdrawPayout">Отримати схвалений транш: ${amount(item.authorCredit)} ETH</button>`);
   if (item.state === 5 && contribution > 0n && !claimed) actions.push(`<button class="primary" data-action="claimRefund">Забрати повернення: ${amount((await c.refundable(account())).toString())} ETH</button>`);
   if (claimed) actions.push(`<p class="hint">Повернення за вашим внеском уже отримано.</p>`);
+  if (!open && (activeAddress !== address || !$("#detail-dialog").open || busy || document.activeElement?.closest("form"))) return;
+  const signature = JSON.stringify({
+    item: { ...item, blockNumber: undefined, blockHash: undefined },
+    account: account(), contribution: contribution.toString(), claimed, voted,
+    fundingEnded: clock >= Number(item.fundingDeadline),
+    submissionEnded: clock >= Number(item.submissionDeadline),
+    votingEnded: current ? clock >= Number(current.voteDeadline) : false,
+  });
+  if (!open && signature === detailSignature) return;
+  detailSignature = signature;
   $("#detail").innerHTML = `<span class="badge">${states[item.state]}</span><h2 class="detail-title">${escape(item.metadata.title)}</h2><p class="detail-description">${escape(item.metadata.description)}</p>
     <div class="detail-metrics"><div><small>Зібрано / ціль</small><b>${amount(item.total)} / ${amount(item.goal)} ETH</b></div><div><small>Прогноз збору</small><b>${prediction ? (prediction.scoreBps / 100).toFixed(1) + "%" : "Ще немає"}</b></div><div><small>Ваш внесок</small><b>${amount(contribution.toString())} ETH</b></div></div>
+    <p class="hint" id="funds-summary">Зібрано за весь час: <b>${amount(item.total)} ETH</b>. Баланс контракту: <b>${amount(item.balance)} ETH</b>.<br>Виплачено автору: <b>${amount((BigInt(item.released) - BigInt(item.authorCredit)).toString())} ETH</b> · Очікує отримання автором: <b>${amount(item.authorCredit)} ETH</b> · Повернуто вкладникам: <b>${amount(item.refunded)} ETH</b>.</p>
     <p class="hint">Голоси зважені за внесками. Кворум — 50% зібраної суми, схвалення — більше голосів «за», ніж «проти». Нічия або відсутність кворуму відкриває повернення.</p>
+    ${item.state === 3 ? `<p class="hint" id="quorum-status">Участь у голосуванні: ${amount((BigInt(current.yesWeight) + BigInt(current.noWeight)).toString())} із ${amount(item.total)} ETH. ${2n * (BigInt(current.yesWeight) + BigInt(current.noWeight)) >= BigInt(item.total) ? "Кворум досягнуто." : "Кворуму ще немає: потрібно щонайменше 50% ваги внесків."} Голос дозволяє виплату лише ${amount(current.amount)} ETH за цей етап; нового внеску немає.</p>` : ""}
     ${item.milestones.map((m, i) => `<section class="stage"><h4>${i + 1}. ${escape(item.metadata.milestoneTitles?.[i] || "Етап")} · ${amount(m.amount)} ETH</h4><p>${["Очікує звіту", "Голосування", "Схвалено", "Відхилено"][m.status]}${m.status === 1 ? ` · за ${amount(m.yesWeight)} / проти ${amount(m.noWeight)} ETH · до ${new Date(Number(m.voteDeadline) * 1000).toLocaleString("uk-UA")}` : ""}</p>${m.reportHash !== "0x" + "0".repeat(64) ? `<button class="quiet" data-report="${m.reportHash}">Прочитати звіт</button><div class="report-text" id="report-${i}"></div>` : ""}</section>`).join("")}
     ${prediction ? '<button class="quiet" id="model-decision">Рішення моделі</button>' : ""}
     <button class="quiet" id="decision-history">Історія прогнозів</button>
     <button class="quiet" id="verify-metadata">Перевірити дані кампанії</button>
     <div class="actions">${canWrite ? actions.join("") : '<p>Перемкніть гаманець на локальну мережу.</p>'}</div><div class="audit" data-campaign="${escape(address)}">Автор: ${escape(item.author)}<br>Контракт: ${escape(address)}<br><a href="/api/content/${item.metadataHash}" target="_blank" rel="noopener">Незмінні вхідні дані та параметри</a>${prediction ? `<br>Модель: ${escape(prediction.modelHash)}<br><a href="/api/content/${prediction.auditHash}" target="_blank" rel="noopener">Аудит прогнозу</a>` : ""}</div>`;
-  if (!$("#detail-dialog").open) $("#detail-dialog").showModal();
+  if (open && !$("#detail-dialog").open) $("#detail-dialog").showModal();
   $("#model-decision")?.addEventListener("click", () => openAudit(address, prediction, true));
   $("#decision-history").addEventListener("click", () => openAudit(address, prediction, false));
   $("#verify-metadata").addEventListener("click", () => task(async () => {
@@ -237,7 +268,6 @@ async function detail(address) {
   })));
   document.querySelectorAll("[data-vote]").forEach(button => button.addEventListener("click", () => task(async () => { await transact(c, "vote", button.dataset.vote === "true"); await refresh(); })));
   document.querySelectorAll("[data-report]").forEach(button => button.addEventListener("click", () => task(async () => { const value = await verifiedContent(button.dataset.report); button.nextElementSibling.textContent = value.body; })));
-  $("#advance")?.addEventListener("click", () => task(async () => { await api("/api/dev/advance", { seconds: Number(current.voteDeadline) - clock + 1 }); await refresh(); }));
   $("#contribution-form")?.addEventListener("submit", event => { event.preventDefault(); task(async () => { const value = new FormData(event.target).get("amount"); await transact(c, "contribute", { value: parseEther(value) }); await refresh(); }); });
   $("#report-form")?.addEventListener("submit", event => { event.preventDefault(); task(async () => { const report = await api("/api/reports", { body: new FormData(event.target).get("body") }); await transact(c, "submitReport", report.hash); await refresh(); }); });
 }
@@ -247,6 +277,7 @@ $("#open-create").addEventListener("click", () => $("#create-dialog").showModal(
 document.querySelectorAll("[data-close]").forEach(button => button.addEventListener("click", () => { $(`#${button.dataset.close}`).close(); if (button.dataset.close === "detail-dialog") activeAddress = null; }));
 $("#detail-dialog").addEventListener("close", () => activeAddress = null);
 $("#refresh").addEventListener("click", () => task(refresh));
+$("#load-more").addEventListener("click", () => task(async () => { campaignLimit += 50; await refresh(); }));
 $("#account").addEventListener("change", () => task(refresh));
 $("#role-view").addEventListener("click", event => {
   const button = event.target.closest("[data-view]");
@@ -260,8 +291,10 @@ $("#filters").addEventListener("click", event => { const button = event.target.c
 $("#create-form").addEventListener("submit", event => {
   event.preventDefault(); task(async () => {
     const values = Object.fromEntries(new FormData(event.target));
-    const selectedCategory = catalog.categories.find(item => item.category === values.category);
-    const saved = await api("/api/metadata", { ...values, main_category: selectedCategory.main_category,
+    const selectedCategory = catalog.categories.find(item => JSON.stringify([item.main_category, item.category]) === values.category);
+    if (!selectedCategory) throw new Error("Оберіть категорію кампанії зі списку.");
+    const saved = await api("/api/metadata", { ...values, category: selectedCategory.category, main_category: selectedCategory.main_category,
+      votingDuration: Number(values.votingMinutes) * 60,
       milestoneBps: [Number(values.firstPercent) * 100, 10000 - Number(values.firstPercent) * 100],
       milestoneTitles: [values.firstTitle, values.secondTitle] });
     const f = new Contract(config.factory, config.abi.CampaignFactory, rpc);
@@ -270,6 +303,7 @@ $("#create-form").addEventListener("submit", event => {
     $("#create-dialog").close(); await refresh();
     const creation = receipt.logs.find(log => log.address.toLowerCase() === config.factory.toLowerCase());
     await detail(f.interface.parseLog(creation).args.campaign);
+    showTransaction("Транзакцію підтверджено", receipt.hash);
   });
 });
 async function init() {
@@ -279,16 +313,16 @@ async function init() {
   $("#account").innerHTML = config.accounts.slice(1, 4).map((address, index) => `<option value="${address}" ${index === 0 ? "selected" : ""}>${labels[index]} · ${address.slice(0, 6)}…</option>`).join("");
   $("#network").textContent = "● Local · 31337";
   catalog = await api("/api/catalog");
-  $("#category").innerHTML = catalog.categories.map(item => `<option value="${escape(item.category)}">${escape(item.main_category)} / ${escape(item.category)}</option>`).join("");
+  $("#category").innerHTML = catalog.categories.map(item => `<option value="${escape(JSON.stringify([item.main_category, item.category]))}">${escape(item.main_category)} / ${escape(item.category)}</option>`).join("");
   for (const [selector, key, selected] of [["#currency", "currencies", "USD"], ["#country", "countries", "US"]]) {
     $(selector).innerHTML = catalog[key].map(value => `<option ${value === selected ? "selected" : ""}>${escape(value)}</option>`).join("");
   }
   async function modelStatus(attempt = 0) {
     try {
-      const model = await api("/api/model"), metrics = model.metrics[model.selected].test;
-      $("#model-status").textContent = `${model.usesDescription ? "Текст + числові ознаки" : "Числовий прототип"} · ROC-AUC ${metrics.roc_auc.toFixed(3)} · історичний тест. Прогноз збору, а не гарантія виконання.`;
+      await api("/api/model");
+      $("#model-status").textContent = "Модель готова до оцінки кампаній. Прогноз збору бюджету не гарантує виконання проєкту.";
     } catch {
-      $("#model-status").textContent = "Модель завантажується або потребує навчання. Чернетки доступні; збір відкриється після прогнозу.";
+      $("#model-status").textContent = "Оцінювання тимчасово недоступне. Чернетку можна зберегти й повернутися до прогнозу пізніше.";
       if (attempt < 20) setTimeout(() => modelStatus(attempt + 1), 1000);
     }
   }
@@ -296,7 +330,19 @@ async function init() {
   await refresh();
   void startNotifications().catch(error => console.warn(error.message));
 }
-init().catch(error => { $("#campaign-list").textContent = "Сервіс недоступний. Перевірте запуск npm run dev."; toast(error.message); });
+init().catch(error => { $("#campaign-list").textContent = "Не вдалося завантажити кампанії. Спробуйте оновити сторінку."; toast(error.message); });
+
+let updatingDetails = false;
+setInterval(async () => {
+  if (busy || updatingDetails || !activeAddress || !$("#detail-dialog").open || $("#audit-dialog").open || document.activeElement?.closest("form")) return;
+  updatingDetails = true;
+  try {
+    const address = activeAddress;
+    clock = (await rpc.getBlock("latest")).timestamp;
+    if (activeAddress === address && $("#detail-dialog").open) await detail(address, false);
+  } catch (error) { console.warn(error.shortMessage || error.message); }
+  finally { updatingDetails = false; }
+}, 3000);
 
 async function startNotifications() {
   const labels = {

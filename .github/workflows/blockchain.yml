@@ -18,16 +18,48 @@ jobs:
           cache: pip
           cache-dependency-path: requirements-security.lock
       - run: npm ci
-      - run: python scripts/setup_blockchain_tools.py
+      - run: npm audit --omit=dev
+      - run: python scripts/quality/install_tools.py
       - run: python -m pip install -r requirements-security.lock
       - run: npm test
       - run: npm run test:contracts
-      - run: npm run coverage:contracts
-      - run: python scripts/security.py
-      - run: npm run lab2:demo
-      - run: npm run lab2:integrity
+      - run: npm run coverage
+      - run: python scripts/quality/security.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: blockchain-results
-          path: reports/lab2/
+          path: data/measurements/contracts/
+  application:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.22.0'
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci
+      - run: npm run setup
+      - run: npm run test:python
+      - name: Start application
+        run: |
+          npm run dev > /tmp/stepfund-server.log 2>&1 &
+          for attempt in {1..60}; do
+            if curl --fail --silent http://127.0.0.1:3000/api/model > /dev/null; then exit 0; fi
+            sleep 1
+          done
+          cat /tmp/stepfund-server.log
+          exit 1
+      - run: npm run test:api
+      - run: npm run test:workflow
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: application-results
+          path: data/measurements/

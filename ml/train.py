@@ -106,7 +106,7 @@ def main():
     parser.add_argument("--numeric-only", action="store_true", help="Explicitly train an incomplete numeric prototype")
     args = parser.parse_args()
     if not args.numeric_only and not args.descriptions.is_file():
-        raise FileNotFoundError("Run scripts/download_descriptions.py, or explicitly choose --numeric-only")
+        raise FileNotFoundError("Run scripts/data/fetch_descriptions.py, or explicitly choose --numeric-only")
     descriptions = args.descriptions if not args.numeric_only else None
     data, audit = load_campaigns(args.data, descriptions)
     if descriptions is not None:
@@ -177,7 +177,7 @@ def main():
                        ([] if use_text else ["Numeric prototype only: no description source was available."]),
     }
     (output / "manifest.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
-    reports = ROOT / "reports/ml"
+    reports = ROOT / "data/measurements/model"
     reports.mkdir(parents=True, exist_ok=True)
     (reports / "metrics.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
     processed = ROOT / "data/processed"

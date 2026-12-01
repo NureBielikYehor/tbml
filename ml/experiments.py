@@ -40,7 +40,7 @@ def main():
         threshold=max(np.linspace(.1,.9,81),key=lambda t:f1_score(y["validation"],p>=t))
         evaluation[name]=metrics(y["test"],model.predict_proba(features["test"])[:,1],threshold)
         print(name,evaluation[name],flush=True)
-    manifest=json.loads((ROOT/"reports/ml/metrics.json").read_text())
+    manifest=json.loads((ROOT/"data/measurements/model/metrics.json").read_text())
     selected=bundle["selected"]
     evaluation["text_and_numeric_logistic"]=manifest["evaluation"]["logistic_regression"]["test"]
     stored=pd.read_csv(ROOT/"data/processed/test-predictions.csv")
@@ -64,8 +64,8 @@ def main():
       "bootstrap_samples":1000,"inference_50_warm_calls_ms":{"median":float(np.median(latencies)),"p95":float(np.quantile(latencies,.95))},
       "hardware":platform.platform(),"limitations":["Bootstrap assumes independent test cases; it does not measure cross-platform or temporal deployment uncertainty.",
        "Warm inference excludes process startup, HTTP, and chain confirmation.","Ablations use the same cohort and chronological splits as the main experiment; they do not alter the selected production model."]}
-    (ROOT/"reports/ml/experiments.json").write_text(json.dumps(report,indent=2)+"\n")
-    out=ROOT/"reports/figures"
+    (ROOT/"data/measurements/model/experiments.json").write_text(json.dumps(report,indent=2)+"\n")
+    out=ROOT/"data/measurements/model/figures"
     for kind in ["roc","pr","calibration"]:
         plt.figure(figsize=(8,5))
         for name in ["baseline","logistic_regression","gradient_boosting"]:

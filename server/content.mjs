@@ -3,7 +3,6 @@ import path from "node:path";
 import { DatabaseSync } from "node:sqlite";
 import { id, parseEther } from "ethers";
 
-const folder = "data/local/content";
 let db;
 function database() {
   if (!db) {
@@ -29,16 +28,8 @@ export function saveContent(value) {
 export function readContent(hash) {
   if (!/^0x[0-9a-fA-F]{64}$/.test(hash)) throw new Error("Invalid content hash");
   const normalized = hash.toLowerCase();
-  let row = database().prepare("SELECT body FROM content WHERE hash = ?").get(normalized);
-  // Import existing local demo files lazily, checking integrity before persisting them.
-  if (!row) {
-    const filename = `${folder}/${normalized.slice(2)}.json`;
-    if (!fs.existsSync(filename)) throw new Error("Content not found");
-    const body = fs.readFileSync(filename, "utf8");
-    if (id(body).toLowerCase() !== normalized) throw new Error("Content integrity check failed");
-    database().prepare("INSERT INTO content(hash, body) VALUES (?, ?)").run(normalized, body);
-    row = { body };
-  }
+  const row = database().prepare("SELECT body FROM content WHERE hash = ?").get(normalized);
+  if (!row) throw new Error("Content not found");
   if (id(row.body).toLowerCase() !== normalized) throw new Error("Content integrity check failed");
   return JSON.parse(row.body);
 }
